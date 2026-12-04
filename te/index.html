@@ -387,6 +387,31 @@ section{padding:72px 0}
 .tax-note{margin-top:6px;font-size:.9rem!important;color:var(--muted)!important}
 .give-note b{color:var(--green)}
 @media (max-width:920px){.org-reg.tax{margin-left:0;margin-top:8px}.tax-box{padding:18px}}
+
+/* ---- round 2: use full width, remove leftover gaps ---- */
+.wrap{max-width:1320px!important;padding:0 32px}
+section{padding:56px 0}
+.services{padding:48px 0}
+.letter{padding:56px 0!important}
+.contact{padding:52px 0}
+.committee{padding-bottom:44px}
+.sec-head,.give-head{margin-bottom:26px!important}
+.hero{min-height:auto!important}
+.hero .wrap{padding-top:96px!important;padding-bottom:52px!important}
+.appeal-grid{align-items:stretch!important}
+.appeal-img img{height:100%;aspect-ratio:auto!important;min-height:420px}
+.appeal-img::before{display:none}
+.letter-grid{align-items:start!important}
+.letter-card{height:auto!important;padding-bottom:40px!important}
+.glance{position:static}
+.where-grid{border-bottom:0}
+.promise{margin-top:18px}
+
+.reg-grid{gap:40px}
+.cert img{max-height:560px;object-fit:contain}
+.visit-grid{align-items:start!important}
+.visit-grid > .card{margin-top:42px}
+@media (max-width:920px){.wrap{padding:0 20px}.appeal-img img{min-height:0;aspect-ratio:4/3!important}.visit-grid > .card{margin-top:0}}
 /* sticky give bar (mobile) */
 .givebar{display:none}
 
