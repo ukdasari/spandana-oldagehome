@@ -317,6 +317,17 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
   .aims{grid-template-columns:1fr}
   .execs{padding:22px 16px}
 }
+
+.execs{background:transparent!important;border:0!important;padding:0!important;margin-top:46px}
+.execs h3{font-size:1.5rem!important;margin-bottom:22px!important}
+.xm-grid{display:grid;grid-template-columns:repeat(7,1fr);gap:14px}
+.xm{background:#fff;border:1px solid var(--line);border-radius:14px;padding:20px 10px 18px;text-align:center;transition:transform .2s,box-shadow .2s}
+.xm:hover{transform:translateY(-3px);box-shadow:0 18px 34px -24px rgba(31,94,42,.6)}
+.xm .av{width:52px;height:52px;border-radius:50%;background:#E3EFDD;color:var(--green);display:grid;place-items:center;margin:0 auto 12px;font-family:'Fraunces',serif;font-weight:600;font-size:1.1rem}
+.xm h4{font-family:'Fraunces',serif;font-weight:600;font-size:1rem;line-height:1.25;color:var(--earth);margin-bottom:4px}
+.xm .r{font-size:.66rem;font-weight:900;letter-spacing:.1em;text-transform:uppercase;color:var(--green-2)}
+@media (max-width:1100px){.xm-grid{grid-template-columns:repeat(5,1fr)}}
+@media (max-width:920px){.xm-grid{grid-template-columns:repeat(2,1fr)}.xm{padding:16px 8px}}
 /* sticky give bar (mobile) */
 .givebar{display:none}
 
@@ -348,13 +359,14 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 
 /* ---- Telugu typography ---- */
 body{font-family:'Noto Sans Telugu','Mulish',system-ui,sans-serif;line-height:1.75;font-size:17px}
-h1,h2,h3,.org-name,.letter-card p,.appeal p.big,.promise,.vsteps b,.timeline li b,.where h3,.svc b,.mem h3,.person h3,.addr b,.brand-txt b,.tier .meals{font-family:'Noto Serif Telugu','Fraunces',Georgia,serif}
+h1,h2,h3,.org-name,.letter-card p,.appeal p.big,.promise,.vsteps b,.timeline li b,.where h3,.svc b,.mem h3,.person h3,.addr b,.brand-txt b,.tier .meals,.xm h4{font-family:'Noto Serif Telugu','Fraunces',Georgia,serif}
 h1,h2,h3{line-height:1.35}
 .hero h1{font-size:clamp(1.9rem,3.8vw,3rem)!important;line-height:1.35}
 .org-name{line-height:1.35}
 .org-name span{text-transform:none;letter-spacing:0;font-size:.8em}
-.eyebrow,.org-reg,.row .k,.person .role,.mem .r,label,.tier .pop,.brand-txt span,.reg-facts dt{letter-spacing:.02em!important;text-transform:none!important}
+.eyebrow,.org-reg,.row .k,.person .role,.mem .r,.xm .r,label,.tier .pop,.brand-txt span,.reg-facts dt{letter-spacing:.02em!important;text-transform:none!important}
 .eyebrow{font-size:.9rem}
+.xm .r{font-size:.8rem}
 .reg-facts dt{font-size:.85rem}
 .sign .script{font-family:'Noto Serif Telugu',serif;font-size:1.7rem}
 .nav ul a{font-size:.92rem}
@@ -537,8 +549,23 @@ h1,h2,h3{line-height:1.35}
       
     </div>
     <div class="execs">
-      <h3>కార్యవర్గ సభ్యులు</h3>
-      <ul><li>కల్పన పాలడి</li><li>శ్రీనివాస్ అంకం</li><li>ప్రవీణ్ కుమార్ పాలడి</li><li>గోవర్ధన గాజం</li><li>రాజశేఖర్ బూరం</li><li>మురళి పాలడి</li><li>వీరేందర్ పాలడి</li><li>బాబురావు గడిగె</li><li>సత్యనారాయణ గంజి</li><li>సుగుణ రుద్ర</li><li>సూర్యప్రకాష్ పల్లటి</li><li>బాలకృష్ణ కౌకుంట్ల</li><li>వెంకట్ కిరణ్ శ్రీపురం</li><li>రాజ్‌కమల్ వాసం</li></ul>
+      <h3>కార్యవర్గం</h3>
+      <div class="xm-grid">
+        <div class="xm"><div class="av">క</div><h4>కల్పన పాలడి</h4><div class="r">కార్యవర్గ సభ్యులు</div></div>
+        <div class="xm"><div class="av">శ్రీ</div><h4>శ్రీనివాస్ అంకం</h4><div class="r">కార్యవర్గ సభ్యులు</div></div>
+        <div class="xm"><div class="av">ప్ర</div><h4>ప్రవీణ్ కుమార్ పాలడి</h4><div class="r">కార్యవర్గ సభ్యులు</div></div>
+        <div class="xm"><div class="av">గో</div><h4>గోవర్ధన గాజం</h4><div class="r">కార్యవర్గ సభ్యులు</div></div>
+        <div class="xm"><div class="av">రా</div><h4>రాజశేఖర్ బూరం</h4><div class="r">కార్యవర్గ సభ్యులు</div></div>
+        <div class="xm"><div class="av">ము</div><h4>మురళి పాలడి</h4><div class="r">కార్యవర్గ సభ్యులు</div></div>
+        <div class="xm"><div class="av">వీ</div><h4>వీరేందర్ పాలడి</h4><div class="r">కార్యవర్గ సభ్యులు</div></div>
+        <div class="xm"><div class="av">బా</div><h4>బాబురావు గడిగె</h4><div class="r">కార్యవర్గ సభ్యులు</div></div>
+        <div class="xm"><div class="av">స</div><h4>సత్యనారాయణ గంజి</h4><div class="r">కార్యవర్గ సభ్యులు</div></div>
+        <div class="xm"><div class="av">సు</div><h4>సుగుణ రుద్ర</h4><div class="r">కార్యవర్గ సభ్యులు</div></div>
+        <div class="xm"><div class="av">సూ</div><h4>సూర్యప్రకాష్ పల్లటి</h4><div class="r">కార్యవర్గ సభ్యులు</div></div>
+        <div class="xm"><div class="av">బా</div><h4>బాలకృష్ణ కౌకుంట్ల</h4><div class="r">కార్యవర్గ సభ్యులు</div></div>
+        <div class="xm"><div class="av">వెం</div><h4>వెంకట్ కిరణ్ శ్రీపురం</h4><div class="r">కార్యవర్గ సభ్యులు</div></div>
+        <div class="xm"><div class="av">రా</div><h4>రాజ్‌కమల్ వాసం</h4><div class="r">కార్యవర్గ సభ్యులు</div></div>
+      </div>
     </div>
     <div class="trustline"><span>✔ రంగారెడ్డి సొసైటీల రిజిస్ట్రార్ వద్ద దాఖలైన కమిటీ — ఆమోదం: <b>12 ఆగస్టు 2026</b></span></div>
   </div>

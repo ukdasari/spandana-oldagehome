@@ -318,6 +318,17 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
   .aims{grid-template-columns:1fr}
   .execs{padding:22px 16px}
 }
+
+.execs{background:transparent!important;border:0!important;padding:0!important;margin-top:46px}
+.execs h3{font-size:1.5rem!important;margin-bottom:22px!important}
+.xm-grid{display:grid;grid-template-columns:repeat(7,1fr);gap:14px}
+.xm{background:#fff;border:1px solid var(--line);border-radius:14px;padding:20px 10px 18px;text-align:center;transition:transform .2s,box-shadow .2s}
+.xm:hover{transform:translateY(-3px);box-shadow:0 18px 34px -24px rgba(31,94,42,.6)}
+.xm .av{width:52px;height:52px;border-radius:50%;background:#E3EFDD;color:var(--green);display:grid;place-items:center;margin:0 auto 12px;font-family:'Fraunces',serif;font-weight:600;font-size:1.1rem}
+.xm h4{font-family:'Fraunces',serif;font-weight:600;font-size:1rem;line-height:1.25;color:var(--earth);margin-bottom:4px}
+.xm .r{font-size:.66rem;font-weight:900;letter-spacing:.1em;text-transform:uppercase;color:var(--green-2)}
+@media (max-width:1100px){.xm-grid{grid-template-columns:repeat(5,1fr)}}
+@media (max-width:920px){.xm-grid{grid-template-columns:repeat(2,1fr)}.xm{padding:16px 8px}}
 /* sticky give bar (mobile) */
 .givebar{display:none}
 
@@ -521,8 +532,23 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
       
     </div>
     <div class="execs">
-      <h3>Executive members</h3>
-      <ul><li>Kalpana Paladi</li><li>Srinivas Ankam</li><li>Praveen Kumar Paladhi</li><li>Govardhana Gajam</li><li>Rajashekar Buram</li><li>Murali Paladhi</li><li>Veerender Paladhi</li><li>Babu Rao Gadige</li><li>Satyanarayana Ganji</li><li>Suguna Rudra</li><li>Surya Prakash Pallati</li><li>Balakrishna Kaukuntla</li><li>Venkat Kiran Sripuram</li><li>Rajkamal Vasam</li></ul>
+      <h3>Executive committee</h3>
+      <div class="xm-grid">
+        <div class="xm"><div class="av">KP</div><h4>Kalpana Paladi</h4><div class="r">Executive Member</div></div>
+        <div class="xm"><div class="av">SA</div><h4>Srinivas Ankam</h4><div class="r">Executive Member</div></div>
+        <div class="xm"><div class="av">PP</div><h4>Praveen Kumar Paladhi</h4><div class="r">Executive Member</div></div>
+        <div class="xm"><div class="av">GG</div><h4>Govardhana Gajam</h4><div class="r">Executive Member</div></div>
+        <div class="xm"><div class="av">RB</div><h4>Rajashekar Buram</h4><div class="r">Executive Member</div></div>
+        <div class="xm"><div class="av">MP</div><h4>Murali Paladhi</h4><div class="r">Executive Member</div></div>
+        <div class="xm"><div class="av">VP</div><h4>Veerender Paladhi</h4><div class="r">Executive Member</div></div>
+        <div class="xm"><div class="av">BG</div><h4>Babu Rao Gadige</h4><div class="r">Executive Member</div></div>
+        <div class="xm"><div class="av">SG</div><h4>Satyanarayana Ganji</h4><div class="r">Executive Member</div></div>
+        <div class="xm"><div class="av">SR</div><h4>Suguna Rudra</h4><div class="r">Executive Member</div></div>
+        <div class="xm"><div class="av">SP</div><h4>Surya Prakash Pallati</h4><div class="r">Executive Member</div></div>
+        <div class="xm"><div class="av">BK</div><h4>Balakrishna Kaukuntla</h4><div class="r">Executive Member</div></div>
+        <div class="xm"><div class="av">VS</div><h4>Venkat Kiran Sripuram</h4><div class="r">Executive Member</div></div>
+        <div class="xm"><div class="av">RV</div><h4>Rajkamal Vasam</h4><div class="r">Executive Member</div></div>
+      </div>
     </div>
     <div class="trustline"><span>✔ Committee as filed with the Registrar of Societies, Ranga Reddy — acknowledged <b>12 August 2026</b></span></div>
   </div>
