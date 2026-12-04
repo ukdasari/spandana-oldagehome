@@ -413,6 +413,21 @@ section{padding:56px 0}
 .visit-grid{align-items:start!important}
 .visit-grid > .card{margin-top:42px}
 @media (max-width:920px){.wrap{padding:0 20px}.appeal-img img{min-height:0;aspect-ratio:4/3!important}.visit-grid > .card{margin-top:0}}
+
+/* ---- compact "where your money goes" ---- */
+#where{padding:44px 0!important}
+.where-row{display:grid;grid-template-columns:300px 1fr;gap:36px;align-items:center}
+.where-head h2{font-size:clamp(1.6rem,2.4vw,2.1rem)}
+.where-head .eyebrow{margin-bottom:8px}
+#where .where-grid{border-top:0;border-bottom:0;gap:14px}
+#where .where{display:flex;gap:14px;align-items:flex-start;padding:18px 18px;border:1px solid var(--line)!important;border-radius:14px;background:#fff}
+#where .where .ic{width:44px;height:44px;margin:0;flex-shrink:0}
+#where .where h3{font-size:1.15rem;margin-bottom:2px}
+#where .where p{font-size:.92rem;line-height:1.5}
+#where .promise{margin-top:18px;font-size:1.15rem}
+#where .where{align-items:center}
+#where .wt{min-width:0}
+@media (max-width:920px){.where-row{grid-template-columns:1fr;gap:18px}.where-head{text-align:center}#where .where-grid{grid-template-columns:1fr}}
 /* sticky give bar (mobile) */
 .givebar{display:none}
 
@@ -558,23 +573,22 @@ section{padding:56px 0}
 <!-- WHERE -->
 <section id="where">
   <div class="wrap">
-    <div style="text-align:center;max-width:640px;margin:0 auto 34px">
+    <div class="where-row">
+    <div class="where-head">
       <span class="eyebrow">Where your money goes</span>
       <h2>Straight to the people who need it.</h2>
     </div>
     <div class="where-grid">
       <div class="where">
-        <div class="ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h18a9 9 0 0 1-18 0z"/><path d="M8 8c0-1.5 1-1.5 1-3M12 8c0-1.5 1-1.5 1-3M16 8c0-1.5 1-1.5 1-3"/></svg></div>
-        <h3>Food</h3><p>Nourishing, freshly cooked lunches and dinners, served every day.</p>
+        <div class="ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h18a9 9 0 0 1-18 0z"/><path d="M8 8c0-1.5 1-1.5 1-3M12 8c0-1.5 1-1.5 1-3M16 8c0-1.5 1-1.5 1-3"/></svg></div><div class="wt"><h3>Food</h3><p>Nourishing, freshly cooked lunches and dinners, served every day.</p></div>
       </div>
       <div class="where">
-        <div class="ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="8" width="18" height="12" rx="2"/><path d="M8 8V6a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2M12 11v6M9 14h6"/></svg></div>
-        <h3>Medicines</h3><p>The everyday prescriptions and care that aging bodies need.</p>
+        <div class="ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="8" width="18" height="12" rx="2"/><path d="M8 8V6a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2M12 11v6M9 14h6"/></svg></div><div class="wt"><h3>Medicines</h3><p>The everyday prescriptions and care that aging bodies need.</p></div>
       </div>
       <div class="where">
-        <div class="ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-4 10.5c.7.7 1 1.5 1 2.5h6c0-1 .3-1.8 1-2.5A6 6 0 0 0 12 3z"/></svg></div>
-        <h3>Utilities</h3><p>Electricity, water and the basics that keep the home running.</p>
+        <div class="ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-4 10.5c.7.7 1 1.5 1 2.5h6c0-1 .3-1.8 1-2.5A6 6 0 0 0 12 3z"/></svg></div><div class="wt"><h3>Utilities</h3><p>Electricity, water and the basics that keep the home running.</p></div>
       </div>
+    </div>
     </div>
     <p class="promise">Our promise: <b>every penny</b> directly funds essentials for the residents.</p>
   </div>
