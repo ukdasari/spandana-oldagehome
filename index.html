@@ -290,6 +290,34 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 .lang{font-weight:800;font-size:.9rem;text-decoration:none;color:var(--terra);border:1.5px solid var(--line);border-radius:999px;padding:7px 14px;white-space:nowrap;background:#fff}
 .lang:hover{border-color:var(--terra)}
 @media (max-width:1120px){.lang{margin-left:auto}.nav > .lang + .btn{margin-left:0}}
+
+/* ---- executive members + registration ---- */
+.execs{margin-top:34px;background:#fff;border:1px solid var(--line);border-radius:16px;padding:26px 28px}
+.execs h3{font-size:1.2rem;margin-bottom:14px;text-align:center}
+.execs ul{list-style:none;display:flex;flex-wrap:wrap;justify-content:center;gap:10px}
+.execs li{background:#EEF4EA;color:var(--green);font-weight:800;font-size:.92rem;padding:8px 16px;border-radius:999px}
+.registration{background:var(--sand)}
+.reg-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:56px;align-items:start}
+.reg-facts{margin-top:26px;background:#fff;border:1px solid var(--line);border-radius:14px;padding:6px 22px}
+.reg-facts div{display:grid;grid-template-columns:170px 1fr;gap:14px;padding:13px 0;border-bottom:1px dashed var(--line)}
+.reg-facts div:last-child{border-bottom:0}
+.reg-facts dt{font-size:.74rem;font-weight:900;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);padding-top:3px}
+.reg-facts dd{font-weight:800;color:var(--earth)}
+.aims-h{font-size:1.3rem;margin:30px 0 14px}
+.aims{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.aims li{display:flex;gap:12px;align-items:center;background:#fff;border:1px solid var(--line);border-radius:12px;padding:14px 16px;font-weight:700}
+.aims li span{width:30px;height:30px;border-radius:50%;background:var(--green);color:#fff;display:grid;place-items:center;font-weight:900;flex-shrink:0;font-size:.9rem}
+.cert{position:sticky;top:96px}
+.cert img{width:100%;border-radius:8px;box-shadow:0 30px 60px -30px rgba(46,33,26,.6);border:1px solid var(--line);background:#fff;transition:transform .3s}
+.cert a:hover img{transform:scale(1.02)}
+.cert figcaption{font-size:.88rem;color:var(--muted);margin-top:12px;text-align:center}
+@media (max-width:920px){
+  .reg-grid{grid-template-columns:1fr;gap:36px}
+  .cert{position:static;max-width:420px;margin:0 auto}
+  .reg-facts div{grid-template-columns:1fr;gap:2px}
+  .aims{grid-template-columns:1fr}
+  .execs{padding:22px 16px}
+}
 /* sticky give bar (mobile) */
 .givebar{display:none}
 
@@ -492,7 +520,41 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
       <div class="mem"><div class="av">CR</div><div class="r">Joint Secretary</div><h3>Chiluveru Raghuram</h3><div class="ph">+91 95819 91129</div><div class="acts"><a href="tel:+919581991129">Call</a><a class="wa" href="https://wa.me/919581991129" target="_blank" rel="noopener">WhatsApp</a></div></div>
       
     </div>
-    <div class="trustline"><span>✔ Registered as <b>Spandana Paladi Papaiah Parameshwar Free Old Age Home</b>, Regd. No. <b>1457/17</b></span></div>
+    <div class="execs">
+      <h3>Executive members</h3>
+      <ul><li>Kalpana Paladi</li><li>Srinivas Ankam</li><li>Praveen Kumar Paladhi</li><li>Govardhana Gajam</li><li>Rajashekar Buram</li><li>Murali Paladhi</li><li>Veerender Paladhi</li><li>Babu Rao Gadige</li><li>Satyanarayana Ganji</li><li>Suguna Rudra</li><li>Surya Prakash Pallati</li><li>Balakrishna Kaukuntla</li><li>Venkat Kiran Sripuram</li><li>Rajkamal Vasam</li></ul>
+    </div>
+    <div class="trustline"><span>✔ Committee as filed with the Registrar of Societies, Ranga Reddy — acknowledged <b>12 August 2026</b></span></div>
+  </div>
+</section>
+
+
+<!-- REGISTRATION -->
+<section class="registration" id="registration">
+  <div class="wrap reg-grid">
+    <div>
+      <span class="eyebrow">Registered &amp; accountable</span>
+      <h2>A registered society, run in the open.</h2>
+      <p class="lead" style="margin-top:14px">Spandana is registered with the Government of Telangana under the Societies Registration Act, 2001. Its committee and bylaws are filed with the Registrar of Societies every year.</p>
+      <dl class="reg-facts">
+        <div><dt>Registered name</dt><dd>Spandana Paladi Papaiah Parameshwar Free Old Age Home</dd></div>
+        <div><dt>Registration No.</dt><dd>1457 of 2017</dd></div>
+        <div><dt>Registered with</dt><dd>Registrar of Societies, Ranga Reddy, Government of Telangana</dd></div>
+        <div><dt>Latest filing</dt><dd>Committee &amp; bylaws amendment acknowledged on 12 August 2026</dd></div>
+        <div><dt>Area of operation</dt><dd>All of India</dd></div>
+      </dl>
+      <h3 class="aims-h">Aims of the society</h3>
+      <ul class="aims">
+        <li><span>1</span>Running a free old age home</li>
+        <li><span>2</span>Organising free medical camps</li>
+        <li><span>3</span>Establishing a library</li>
+        <li><span>4</span>Organising cultural programmes for senior citizens</li>
+      </ul>
+    </div>
+    <figure class="cert">
+      <a href="/registration-acknowledgement.jpg" target="_blank" rel="noopener"><img src="/registration-acknowledgement.jpg" alt="Government of Telangana acknowledgement of amendment of society, Spandana Paladi Papaiah Parameshwar Free Old Age Home, No. 1457 of 2017, dated 12 August 2026" loading="lazy"></a>
+      <figcaption>Acknowledgement from the Registrar of Societies, Ranga Reddy (12 Aug 2026). Tap to enlarge.</figcaption>
+    </figure>
   </div>
 </section>
 

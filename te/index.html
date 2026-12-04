@@ -289,6 +289,34 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 .lang{font-weight:800;font-size:.9rem;text-decoration:none;color:var(--terra);border:1.5px solid var(--line);border-radius:999px;padding:7px 14px;white-space:nowrap;background:#fff}
 .lang:hover{border-color:var(--terra)}
 @media (max-width:1120px){.lang{margin-left:auto}.nav > .lang + .btn{margin-left:0}}
+
+/* ---- executive members + registration ---- */
+.execs{margin-top:34px;background:#fff;border:1px solid var(--line);border-radius:16px;padding:26px 28px}
+.execs h3{font-size:1.2rem;margin-bottom:14px;text-align:center}
+.execs ul{list-style:none;display:flex;flex-wrap:wrap;justify-content:center;gap:10px}
+.execs li{background:#EEF4EA;color:var(--green);font-weight:800;font-size:.92rem;padding:8px 16px;border-radius:999px}
+.registration{background:var(--sand)}
+.reg-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:56px;align-items:start}
+.reg-facts{margin-top:26px;background:#fff;border:1px solid var(--line);border-radius:14px;padding:6px 22px}
+.reg-facts div{display:grid;grid-template-columns:170px 1fr;gap:14px;padding:13px 0;border-bottom:1px dashed var(--line)}
+.reg-facts div:last-child{border-bottom:0}
+.reg-facts dt{font-size:.74rem;font-weight:900;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);padding-top:3px}
+.reg-facts dd{font-weight:800;color:var(--earth)}
+.aims-h{font-size:1.3rem;margin:30px 0 14px}
+.aims{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.aims li{display:flex;gap:12px;align-items:center;background:#fff;border:1px solid var(--line);border-radius:12px;padding:14px 16px;font-weight:700}
+.aims li span{width:30px;height:30px;border-radius:50%;background:var(--green);color:#fff;display:grid;place-items:center;font-weight:900;flex-shrink:0;font-size:.9rem}
+.cert{position:sticky;top:96px}
+.cert img{width:100%;border-radius:8px;box-shadow:0 30px 60px -30px rgba(46,33,26,.6);border:1px solid var(--line);background:#fff;transition:transform .3s}
+.cert a:hover img{transform:scale(1.02)}
+.cert figcaption{font-size:.88rem;color:var(--muted);margin-top:12px;text-align:center}
+@media (max-width:920px){
+  .reg-grid{grid-template-columns:1fr;gap:36px}
+  .cert{position:static;max-width:420px;margin:0 auto}
+  .reg-facts div{grid-template-columns:1fr;gap:2px}
+  .aims{grid-template-columns:1fr}
+  .execs{padding:22px 16px}
+}
 /* sticky give bar (mobile) */
 .givebar{display:none}
 
@@ -325,8 +353,9 @@ h1,h2,h3{line-height:1.35}
 .hero h1{font-size:clamp(1.9rem,3.8vw,3rem)!important;line-height:1.35}
 .org-name{line-height:1.35}
 .org-name span{text-transform:none;letter-spacing:0;font-size:.8em}
-.eyebrow,.org-reg,.row .k,.person .role,.mem .r,label,.tier .pop,.brand-txt span{letter-spacing:.02em!important;text-transform:none!important}
+.eyebrow,.org-reg,.row .k,.person .role,.mem .r,label,.tier .pop,.brand-txt span,.reg-facts dt{letter-spacing:.02em!important;text-transform:none!important}
 .eyebrow{font-size:.9rem}
+.reg-facts dt{font-size:.85rem}
 .sign .script{font-family:'Noto Serif Telugu',serif;font-size:1.7rem}
 .nav ul a{font-size:.92rem}
 .nav ul{gap:22px}
@@ -507,7 +536,41 @@ h1,h2,h3{line-height:1.35}
       <div class="mem"><div class="av">ర</div><div class="r">సంయుక్త కార్యదర్శి</div><h3>చిలువేరు రఘురామ్</h3><div class="ph">+91 95819 91129</div><div class="acts"><a href="tel:+919581991129">కాల్</a><a class="wa" href="https://wa.me/919581991129" target="_blank" rel="noopener">వాట్సాప్</a></div></div>
       
     </div>
-    <div class="trustline"><span>✔ నమోదిత సంస్థ: <b>స్పందన పాలడి పాపయ్య పరమేశ్వర్ ఉచిత వృద్ధాశ్రమం</b>, రిజి. నం. <b>1457/17</b></span></div>
+    <div class="execs">
+      <h3>కార్యవర్గ సభ్యులు</h3>
+      <ul><li>కల్పన పాలడి</li><li>శ్రీనివాస్ అంకం</li><li>ప్రవీణ్ కుమార్ పాలడి</li><li>గోవర్ధన గాజం</li><li>రాజశేఖర్ బూరం</li><li>మురళి పాలడి</li><li>వీరేందర్ పాలడి</li><li>బాబురావు గడిగె</li><li>సత్యనారాయణ గంజి</li><li>సుగుణ రుద్ర</li><li>సూర్యప్రకాష్ పల్లటి</li><li>బాలకృష్ణ కౌకుంట్ల</li><li>వెంకట్ కిరణ్ శ్రీపురం</li><li>రాజ్‌కమల్ వాసం</li></ul>
+    </div>
+    <div class="trustline"><span>✔ రంగారెడ్డి సొసైటీల రిజిస్ట్రార్ వద్ద దాఖలైన కమిటీ — ఆమోదం: <b>12 ఆగస్టు 2026</b></span></div>
+  </div>
+</section>
+
+
+<!-- REGISTRATION -->
+<section class="registration" id="registration">
+  <div class="wrap reg-grid">
+    <div>
+      <span class="eyebrow">నమోదిత సంస్థ, పారదర్శక నిర్వహణ</span>
+      <h2>ప్రభుత్వ నమోదిత సంస్థ — పారదర్శకంగా నడుస్తుంది.</h2>
+      <p class="lead" style="margin-top:14px">స్పందన తెలంగాణ ప్రభుత్వం వద్ద సొసైటీల రిజిస్ట్రేషన్ చట్టం, 2001 కింద నమోదైన సంస్థ. కమిటీ, బైలాస్ వివరాలను ప్రతి సంవత్సరం సొసైటీల రిజిస్ట్రార్ వద్ద దాఖలు చేస్తుంది.</p>
+      <dl class="reg-facts">
+        <div><dt>నమోదిత పేరు</dt><dd>స్పందన పాలడి పాపయ్య పరమేశ్వర్ ఉచిత వృద్ధాశ్రమం</dd></div>
+        <div><dt>రిజిస్ట్రేషన్ నం.</dt><dd>1457 / 2017</dd></div>
+        <div><dt>నమోదు కార్యాలయం</dt><dd>సొసైటీల రిజిస్ట్రార్, రంగారెడ్డి, తెలంగాణ ప్రభుత్వం</dd></div>
+        <div><dt>తాజా దాఖలు</dt><dd>కమిటీ &amp; బైలాస్ సవరణ — 12 ఆగస్టు 2026న ఆమోదం</dd></div>
+        <div><dt>కార్యక్షేత్రం</dt><dd>భారతదేశం అంతటా</dd></div>
+      </dl>
+      <h3 class="aims-h">సంస్థ లక్ష్యాలు</h3>
+      <ul class="aims">
+        <li><span>1</span>ఉచిత వృద్ధాశ్రమం నిర్వహణ</li>
+        <li><span>2</span>ఉచిత వైద్య శిబిరాల నిర్వహణ</li>
+        <li><span>3</span>గ్రంథాలయ స్థాపన</li>
+        <li><span>4</span>వృద్ధుల కోసం సాంస్కృతిక కార్యక్రమాలు</li>
+      </ul>
+    </div>
+    <figure class="cert">
+      <a href="/registration-acknowledgement.jpg" target="_blank" rel="noopener"><img src="/registration-acknowledgement.jpg" alt="తెలంగాణ ప్రభుత్వం జారీ చేసిన సొసైటీ సవరణ ఆమోద పత్రం — స్పందన పాలడి పాపయ్య పరమేశ్వర్ ఉచిత వృద్ధాశ్రమం, నం. 1457/2017, 12 ఆగస్టు 2026" loading="lazy"></a>
+      <figcaption>సొసైటీల రిజిస్ట్రార్, రంగారెడ్డి నుండి ఆమోద పత్రం (12 ఆగస్టు 2026). పెద్దదిగా చూడటానికి నొక్కండి.</figcaption>
+    </figure>
   </div>
 </section>
 
