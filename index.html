@@ -874,7 +874,7 @@ section{padding:56px 0}
     tiers.forEach(t=>t.classList.toggle('on',+t.dataset.v===v));
     const m=Math.round(v/200);
     sum.innerHTML=`Your gift of <b>₹${v.toLocaleString('en-IN')}</b> will feed <b>${m}</b> elders${v>=10000?' — and bring you their blessings on video.':'.'}`;
-    plates.innerHTML='';for(let i=0;i<Math.min(m,100);i++){const d=document.createElement('div');d.className='plate';plates.appendChild(d)}
+    plates.innerHTML='';for(let i=0;i<m;i++){const d=document.createElement('div');d.className='plate';plates.appendChild(d)}
   }
   tiers.forEach(t=>t.addEventListener('click',()=>pick(+t.dataset.v)));
   pick(10000);

@@ -893,7 +893,7 @@ h1,h2,h3{line-height:1.35}
     tiers.forEach(t=>t.classList.toggle('on',+t.dataset.v===v));
     const m=Math.round(v/200);
     sum.innerHTML=`మీ <b>₹${v.toLocaleString('en-IN')}</b> విరాళంతో <b>${m}</b> మంది పెద్దలకు భోజనం అందుతుంది${v>=10000?' — వారి ఆశీర్వాదాలు వీడియోలో మీకు చేరుతాయి.':'.'}`;
-    plates.innerHTML='';for(let i=0;i<Math.min(m,100);i++){const d=document.createElement('div');d.className='plate';plates.appendChild(d)}
+    plates.innerHTML='';for(let i=0;i<m;i++){const d=document.createElement('div');d.className='plate';plates.appendChild(d)}
   }
   tiers.forEach(t=>t.addEventListener('click',()=>pick(+t.dataset.v)));
   pick(10000);
