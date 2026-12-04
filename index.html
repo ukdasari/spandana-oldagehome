@@ -89,7 +89,7 @@ header{position:sticky;top:0;z-index:60;background:rgba(251,247,241,.94);backdro
 
 /* GIVE BOX */
 .give{background:var(--sand)}
-.give-head{text-align:center;max-width:680px;margin:0 auto 50px}
+.give-head{text-align:center;max-width:680px;margin:0 auto 34px}
 .tiers{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
 .tier{position:relative;background:var(--paper);border:2px solid var(--line);border-radius:16px;padding:30px 22px 26px;text-align:center;cursor:pointer;transition:all .2s;font-family:inherit;color:inherit}
 .tier:hover{border-color:var(--terra);transform:translateY(-4px)}
@@ -329,6 +329,53 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 .xm .r{font-size:.66rem;font-weight:900;letter-spacing:.1em;text-transform:uppercase;color:var(--green-2)}
 @media (max-width:1100px){.xm-grid{grid-template-columns:repeat(5,1fr)}}
 @media (max-width:920px){.xm-grid{grid-template-columns:repeat(2,1fr)}.xm{padding:16px 8px}}
+
+/* ---- tighter layout + filled gaps ---- */
+section{padding:72px 0}
+.hero .wrap{padding-bottom:64px!important}
+.services{padding:60px 0}
+.contact{padding:64px 0}
+.letter{padding:72px 0!important}
+.committee{padding-bottom:56px}
+.give-head{margin-bottom:34px}
+.promise{margin-top:28px}
+.letter-grid{display:grid;grid-template-columns:1.35fr .65fr;gap:28px;align-items:stretch}
+.glance{background:var(--earth);color:#fff;border-radius:6px;padding:34px 30px;display:flex;flex-direction:column}
+.glance h3{color:#fff;font-size:1.35rem;margin-bottom:16px}
+.glance ul{list-style:none;flex:1}
+.glance li{display:grid;grid-template-columns:96px 1fr;gap:12px;align-items:baseline;padding:13px 0;border-bottom:1px solid rgba(255,255,255,.12)}
+.glance li:last-child{border-bottom:0}
+.glance li b{font-family:'Fraunces',serif;font-weight:600;font-size:1.3rem;color:var(--gold)}
+.glance li span{color:rgba(255,255,255,.82);font-size:.95rem;line-height:1.5}
+.glance-btn{margin-top:20px;width:100%}
+.ps{font-family:'Mulish',sans-serif!important;font-size:.98rem!important;color:var(--muted)!important;margin:22px 0 0!important;padding-top:16px;border-top:1px dashed var(--line)}
+.ps b{color:var(--terra)}
+.after-in{margin-top:22px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.16);border-radius:12px;padding:16px 18px;display:block}
+.after-in p{color:#fff;font-size:.95rem;margin-bottom:10px}
+.after-in a{color:var(--gold)!important;font-size:.92rem}
+.donate .card{display:flex;flex-direction:column}
+.abroad{margin-top:auto;background:var(--sand);border-radius:12px;padding:16px 18px}
+.donate .card .row:last-of-type{margin-bottom:18px}
+.abroad b{display:block;color:var(--earth);margin-bottom:4px}
+.abroad span{color:var(--muted);font-size:.94rem;line-height:1.55}
+.aims-row{margin-top:30px}
+.aims-row .aims-h{margin-top:0}
+.aims-row .aims{grid-template-columns:repeat(4,1fr)}
+.reg-grid{align-items:stretch}
+.cert{display:flex;flex-direction:column;justify-content:center}
+.where-card{margin-top:22px;display:flex;gap:14px;align-items:flex-start;background:#fff;border:1px solid var(--line);border-radius:14px;padding:18px 20px}
+.where-card .pin2{width:42px;height:42px;border-radius:12px;background:var(--sand);color:var(--terra);display:grid;place-items:center;flex-shrink:0}
+.where-card b{display:block;font-family:'Fraunces',serif;font-weight:600;font-size:1.1rem;color:var(--earth)}
+.where-card span{display:block;color:var(--muted);font-size:.95rem;margin:2px 0 6px}
+.where-card a{color:var(--terra);font-weight:800;font-size:.92rem;text-decoration:none}
+@media (max-width:920px){
+  section{padding:56px 0}
+  .letter-grid{grid-template-columns:1fr}
+  .aims-row .aims{grid-template-columns:1fr}
+  .glance li{grid-template-columns:84px 1fr}
+  .letter-card{padding-top:78px!important}
+  .letter-card::before{font-size:6.5rem;top:8px;left:22px}
+}
 /* sticky give bar (mobile) */
 .givebar{display:none}
 
@@ -473,7 +520,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 <!-- WHERE -->
 <section id="where">
   <div class="wrap">
-    <div style="text-align:center;max-width:640px;margin:0 auto 50px">
+    <div style="text-align:center;max-width:640px;margin:0 auto 34px">
       <span class="eyebrow">Where your money goes</span>
       <h2>Straight to the people who need it.</h2>
     </div>
@@ -518,7 +565,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 <!-- COMMITTEE -->
 <section class="committee" id="committee">
   <div class="wrap">
-    <div style="text-align:center;max-width:640px;margin:0 auto 46px">
+    <div style="text-align:center;max-width:640px;margin:0 auto 34px">
       <span class="eyebrow">Our committee</span>
       <h2>The people behind Spandana.</h2>
       <p class="lead" style="margin-top:14px">The home is run by a dedicated committee. Reach out to any of them with questions.</p>
@@ -569,6 +616,14 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
         <div><dt>Latest filing</dt><dd>Committee &amp; bylaws amendment acknowledged on 12 August 2026</dd></div>
         <div><dt>Area of operation</dt><dd>All of India</dd></div>
       </dl>
+      
+    </div>
+    <figure class="cert">
+      <a href="/registration-acknowledgement.jpg" target="_blank" rel="noopener"><img src="/registration-acknowledgement.jpg" alt="Government of Telangana acknowledgement of amendment of society, Spandana Paladi Papaiah Parameshwar Free Old Age Home, No. 1457 of 2017, dated 12 August 2026" loading="lazy"></a>
+      <figcaption>Acknowledgement from the Registrar of Societies, Ranga Reddy (12 Aug 2026). Tap to enlarge.</figcaption>
+    </figure>
+  </div>
+  <div class="wrap aims-row">
       <h3 class="aims-h">Aims of the society</h3>
       <ul class="aims">
         <li><span>1</span>Running a free old age home</li>
@@ -576,17 +631,12 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
         <li><span>3</span>Establishing a library</li>
         <li><span>4</span>Organising cultural programmes for senior citizens</li>
       </ul>
-    </div>
-    <figure class="cert">
-      <a href="/registration-acknowledgement.jpg" target="_blank" rel="noopener"><img src="/registration-acknowledgement.jpg" alt="Government of Telangana acknowledgement of amendment of society, Spandana Paladi Papaiah Parameshwar Free Old Age Home, No. 1457 of 2017, dated 12 August 2026" loading="lazy"></a>
-      <figcaption>Acknowledgement from the Registrar of Societies, Ranga Reddy (12 Aug 2026). Tap to enlarge.</figcaption>
-    </figure>
   </div>
 </section>
 
 <!-- LETTER -->
 <section class="letter">
-  <div class="narrow">
+  <div class="wrap letter-grid">
     <div class="letter-card">
       <p>Dear friend,</p>
       <p>Every time I hear from Spandana, I'm reminded how little it takes to change someone's day. A hot plate of food. Medicine on time. The simple knowledge that someone, somewhere, cares.</p>
@@ -598,14 +648,26 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
           <small>On behalf of Spandana Paladi Papaiah Parameshwar Free Old Age Home</small>
         </div>
       </div>
+      <p class="ps"><b>P.S.</b> Every amount counts — even ₹2,000 gives ten elders a warm meal today.</p>
     </div>
+    <aside class="glance">
+      <h3>Your gift at a glance</h3>
+      <ul>
+        <li><b>₹200</b><span>feeds one elder a warm meal</span></li>
+        <li><b>₹10,000</b><span>a full lunch or dinner for 50 elders — plus a video of their blessings</span></li>
+        <li><b>100%</b><span>of your gift goes to food, medicines and utilities</span></li>
+        <li><b>1457/17</b><span>registered society, Government of Telangana</span></li>
+        <li><b>Visit</b><span>come and serve a meal yourself — we'll arrange it</span></li>
+      </ul>
+      <a href="#donate" class="btn btn-give glance-btn">Give now →</a>
+    </aside>
   </div>
 </section>
 
 <!-- DONATE -->
 <section class="donate" id="donate">
   <div class="wrap">
-    <div style="max-width:640px;margin:0 auto 44px;text-align:center">
+    <div style="max-width:640px;margin:0 auto 34px;text-align:center">
       <span class="eyebrow">Donate</span>
       <h2>Give directly to the home.</h2>
       <p class="lead" style="margin-top:14px">Your gift goes straight into Spandana's own bank account.</p>
@@ -618,6 +680,10 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
         <div class="row"><div><div class="k">Account number</div><div class="v">14561369306</div></div><button class="copy" data-copy="14561369306">Copy</button></div>
         <div class="row"><div><div class="k">IFSC</div><div class="v">KVBL0001456</div></div><button class="copy" data-copy="KVBL0001456">Copy</button></div>
         <div class="row"><div><div class="k">Bank &amp; branch</div><div class="v">Karur Vysya Bank, Dilsukhnagar</div></div></div>
+        <div class="abroad">
+          <b>Giving from outside India?</b>
+          <span>Message Uday on WhatsApp at +1 (312) 504-4076 and he'll help you send your gift. Please add your name in the transfer remarks so we can thank you.</span>
+        </div>
       </div>
       <div class="card upi">
         <h3>Pay by UPI</h3>
@@ -629,11 +695,11 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
           <li>Check the payee shows Spandana Paladi Papa.</li>
           <li>Send your gift.</li>
         </ol>
-      </div>
-    </div>
-    <div class="after">
+    <div class="after after-in">
       <p>🙏 After you give, send us your name so the residents can bless you by name.</p>
       <div style="display:flex;gap:16px;flex-wrap:wrap"><a href="https://wa.me/13125044076?text=Namaste%2C%20I%20just%20donated%20to%20Spandana.%20My%20name%20is%20" target="_blank" rel="noopener">WhatsApp Uday (US)</a><a href="https://wa.me/919866526999?text=Namaste%2C%20I%20just%20donated%20to%20Spandana.%20My%20name%20is%20" target="_blank" rel="noopener">WhatsApp Prabhakar (India)</a></div>
+    </div>
+      </div>
     </div>
   </div>
 </section>
@@ -650,6 +716,11 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
         <li><span class="n">2</span><div><b>We arrange everything</b>We coordinate the meal and let the residents know you're coming.</div></li>
         <li><span class="n">3</span><div><b>Serve, share and be blessed</b>Serve the meal, spend time with the elders and receive their blessings.</div></li>
       </ul>
+      <div class="where-card">
+        <div class="pin2"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg></div>
+        <div><b>Where we are</b><span>Plot No. 55, Road No. 5, Vivekananda Nagar, Mansoorabad, Saroornagar, Hyderabad – 500068</span>
+        <a href="https://www.google.com/maps/search/?api=1&amp;query=Spandana+Old+Age+Home+Vivekananda+Nagar+Mansoorabad+Hyderabad+500068" target="_blank" rel="noopener">Get directions →</a></div>
+      </div>
     </div>
     <div class="card">
       <h3>Plan a visit or dedicate a meal</h3>

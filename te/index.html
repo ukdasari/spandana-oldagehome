@@ -88,7 +88,7 @@ header{position:sticky;top:0;z-index:60;background:rgba(251,247,241,.94);backdro
 
 /* GIVE BOX */
 .give{background:var(--sand)}
-.give-head{text-align:center;max-width:680px;margin:0 auto 50px}
+.give-head{text-align:center;max-width:680px;margin:0 auto 34px}
 .tiers{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
 .tier{position:relative;background:var(--paper);border:2px solid var(--line);border-radius:16px;padding:30px 22px 26px;text-align:center;cursor:pointer;transition:all .2s;font-family:inherit;color:inherit}
 .tier:hover{border-color:var(--terra);transform:translateY(-4px)}
@@ -328,6 +328,53 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 .xm .r{font-size:.66rem;font-weight:900;letter-spacing:.1em;text-transform:uppercase;color:var(--green-2)}
 @media (max-width:1100px){.xm-grid{grid-template-columns:repeat(5,1fr)}}
 @media (max-width:920px){.xm-grid{grid-template-columns:repeat(2,1fr)}.xm{padding:16px 8px}}
+
+/* ---- tighter layout + filled gaps ---- */
+section{padding:72px 0}
+.hero .wrap{padding-bottom:64px!important}
+.services{padding:60px 0}
+.contact{padding:64px 0}
+.letter{padding:72px 0!important}
+.committee{padding-bottom:56px}
+.give-head{margin-bottom:34px}
+.promise{margin-top:28px}
+.letter-grid{display:grid;grid-template-columns:1.35fr .65fr;gap:28px;align-items:stretch}
+.glance{background:var(--earth);color:#fff;border-radius:6px;padding:34px 30px;display:flex;flex-direction:column}
+.glance h3{color:#fff;font-size:1.35rem;margin-bottom:16px}
+.glance ul{list-style:none;flex:1}
+.glance li{display:grid;grid-template-columns:96px 1fr;gap:12px;align-items:baseline;padding:13px 0;border-bottom:1px solid rgba(255,255,255,.12)}
+.glance li:last-child{border-bottom:0}
+.glance li b{font-family:'Fraunces',serif;font-weight:600;font-size:1.3rem;color:var(--gold)}
+.glance li span{color:rgba(255,255,255,.82);font-size:.95rem;line-height:1.5}
+.glance-btn{margin-top:20px;width:100%}
+.ps{font-family:'Mulish',sans-serif!important;font-size:.98rem!important;color:var(--muted)!important;margin:22px 0 0!important;padding-top:16px;border-top:1px dashed var(--line)}
+.ps b{color:var(--terra)}
+.after-in{margin-top:22px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.16);border-radius:12px;padding:16px 18px;display:block}
+.after-in p{color:#fff;font-size:.95rem;margin-bottom:10px}
+.after-in a{color:var(--gold)!important;font-size:.92rem}
+.donate .card{display:flex;flex-direction:column}
+.abroad{margin-top:auto;background:var(--sand);border-radius:12px;padding:16px 18px}
+.donate .card .row:last-of-type{margin-bottom:18px}
+.abroad b{display:block;color:var(--earth);margin-bottom:4px}
+.abroad span{color:var(--muted);font-size:.94rem;line-height:1.55}
+.aims-row{margin-top:30px}
+.aims-row .aims-h{margin-top:0}
+.aims-row .aims{grid-template-columns:repeat(4,1fr)}
+.reg-grid{align-items:stretch}
+.cert{display:flex;flex-direction:column;justify-content:center}
+.where-card{margin-top:22px;display:flex;gap:14px;align-items:flex-start;background:#fff;border:1px solid var(--line);border-radius:14px;padding:18px 20px}
+.where-card .pin2{width:42px;height:42px;border-radius:12px;background:var(--sand);color:var(--terra);display:grid;place-items:center;flex-shrink:0}
+.where-card b{display:block;font-family:'Fraunces',serif;font-weight:600;font-size:1.1rem;color:var(--earth)}
+.where-card span{display:block;color:var(--muted);font-size:.95rem;margin:2px 0 6px}
+.where-card a{color:var(--terra);font-weight:800;font-size:.92rem;text-decoration:none}
+@media (max-width:920px){
+  section{padding:56px 0}
+  .letter-grid{grid-template-columns:1fr}
+  .aims-row .aims{grid-template-columns:1fr}
+  .glance li{grid-template-columns:84px 1fr}
+  .letter-card{padding-top:78px!important}
+  .letter-card::before{font-size:6.5rem;top:8px;left:22px}
+}
 /* sticky give bar (mobile) */
 .givebar{display:none}
 
@@ -359,7 +406,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 
 /* ---- Telugu typography ---- */
 body{font-family:'Noto Sans Telugu','Mulish',system-ui,sans-serif;line-height:1.75;font-size:17px}
-h1,h2,h3,.org-name,.letter-card p,.appeal p.big,.promise,.vsteps b,.timeline li b,.where h3,.svc b,.mem h3,.person h3,.addr b,.brand-txt b,.tier .meals,.xm h4{font-family:'Noto Serif Telugu','Fraunces',Georgia,serif}
+h1,h2,h3,.org-name,.letter-card p,.appeal p.big,.promise,.vsteps b,.timeline li b,.where h3,.svc b,.mem h3,.person h3,.addr b,.brand-txt b,.tier .meals,.xm h4,.glance h3,.where-card b{font-family:'Noto Serif Telugu','Fraunces',Georgia,serif}
 h1,h2,h3{line-height:1.35}
 .hero h1{font-size:clamp(1.9rem,3.8vw,3rem)!important;line-height:1.35}
 .org-name{line-height:1.35}
@@ -374,6 +421,8 @@ h1,h2,h3{line-height:1.35}
 .letter-card p{font-size:1.12rem;line-height:1.9}
 .appeal p.big{font-size:1.3rem;line-height:1.7}
 .tier .desc{line-height:1.55}
+.ps{font-family:'Noto Sans Telugu',sans-serif!important}
+.glance li{grid-template-columns:110px 1fr}
 </style>
 </head>
 <body>
@@ -490,7 +539,7 @@ h1,h2,h3{line-height:1.35}
 <!-- WHERE -->
 <section id="where">
   <div class="wrap">
-    <div style="text-align:center;max-width:640px;margin:0 auto 50px">
+    <div style="text-align:center;max-width:640px;margin:0 auto 34px">
       <span class="eyebrow">మీ డబ్బు ఎక్కడికి వెళ్తుంది</span>
       <h2>అవసరమైన వారికి నేరుగా.</h2>
     </div>
@@ -535,7 +584,7 @@ h1,h2,h3{line-height:1.35}
 <!-- COMMITTEE -->
 <section class="committee" id="committee">
   <div class="wrap">
-    <div style="text-align:center;max-width:640px;margin:0 auto 46px">
+    <div style="text-align:center;max-width:640px;margin:0 auto 34px">
       <span class="eyebrow">మా కమిటీ</span>
       <h2>స్పందన వెనుక ఉన్నవారు.</h2>
       <p class="lead" style="margin-top:14px">ఆశ్రమాన్ని అంకితభావం గల కమిటీ నడుపుతుంది. ఏ సందేహమున్నా వీరిలో ఎవరినైనా సంప్రదించండి.</p>
@@ -586,6 +635,14 @@ h1,h2,h3{line-height:1.35}
         <div><dt>తాజా దాఖలు</dt><dd>కమిటీ &amp; బైలాస్ సవరణ — 12 ఆగస్టు 2026న ఆమోదం</dd></div>
         <div><dt>కార్యక్షేత్రం</dt><dd>భారతదేశం అంతటా</dd></div>
       </dl>
+      
+    </div>
+    <figure class="cert">
+      <a href="/registration-acknowledgement.jpg" target="_blank" rel="noopener"><img src="/registration-acknowledgement.jpg" alt="తెలంగాణ ప్రభుత్వం జారీ చేసిన సొసైటీ సవరణ ఆమోద పత్రం — స్పందన పాలడి పాపయ్య పరమేశ్వర్ ఉచిత వృద్ధాశ్రమం, నం. 1457/2017, 12 ఆగస్టు 2026" loading="lazy"></a>
+      <figcaption>సొసైటీల రిజిస్ట్రార్, రంగారెడ్డి నుండి ఆమోద పత్రం (12 ఆగస్టు 2026). పెద్దదిగా చూడటానికి నొక్కండి.</figcaption>
+    </figure>
+  </div>
+  <div class="wrap aims-row">
       <h3 class="aims-h">సంస్థ లక్ష్యాలు</h3>
       <ul class="aims">
         <li><span>1</span>ఉచిత వృద్ధాశ్రమం నిర్వహణ</li>
@@ -593,17 +650,12 @@ h1,h2,h3{line-height:1.35}
         <li><span>3</span>గ్రంథాలయ స్థాపన</li>
         <li><span>4</span>వృద్ధుల కోసం సాంస్కృతిక కార్యక్రమాలు</li>
       </ul>
-    </div>
-    <figure class="cert">
-      <a href="/registration-acknowledgement.jpg" target="_blank" rel="noopener"><img src="/registration-acknowledgement.jpg" alt="తెలంగాణ ప్రభుత్వం జారీ చేసిన సొసైటీ సవరణ ఆమోద పత్రం — స్పందన పాలడి పాపయ్య పరమేశ్వర్ ఉచిత వృద్ధాశ్రమం, నం. 1457/2017, 12 ఆగస్టు 2026" loading="lazy"></a>
-      <figcaption>సొసైటీల రిజిస్ట్రార్, రంగారెడ్డి నుండి ఆమోద పత్రం (12 ఆగస్టు 2026). పెద్దదిగా చూడటానికి నొక్కండి.</figcaption>
-    </figure>
   </div>
 </section>
 
 <!-- LETTER -->
 <section class="letter">
-  <div class="narrow">
+  <div class="wrap letter-grid">
     <div class="letter-card">
       <p>ప్రియమైన మిత్రులారా,</p>
       <p>స్పందన నుండి కబురు వచ్చిన ప్రతిసారీ, ఒకరి రోజును మార్చడానికి ఎంత కొంచెం సరిపోతుందో గుర్తుకొస్తుంది. ఒక పళ్ళెం వేడి అన్నం. సమయానికి మందు. ఎక్కడో ఎవరో తమను పట్టించుకుంటున్నారనే చిన్న నమ్మకం.</p>
@@ -615,14 +667,26 @@ h1,h2,h3{line-height:1.35}
           <small>స్పందన పాలడి పాపయ్య పరమేశ్వర్ ఉచిత వృద్ధాశ్రమం తరఫున</small>
         </div>
       </div>
+      <p class="ps"><b>పి.ఎస్.</b> ప్రతి రూపాయీ విలువైనదే — ₹2,000తో కూడా ఈరోజు పది మంది పెద్దలకు వేడి భోజనం అందుతుంది.</p>
     </div>
+    <aside class="glance">
+      <h3>మీ విరాళం — ఒక్క చూపులో</h3>
+      <ul>
+        <li><b>₹200</b><span>ఒక పెద్దాయనకు ఒక పూట వేడి భోజనం</span></li>
+        <li><b>₹10,000</b><span>50 మంది పెద్దలకు ఒక పూట పూర్తి భోజనం — వారి ఆశీర్వాదాల వీడియో కూడా</span></li>
+        <li><b>100%</b><span>మీ విరాళం పూర్తిగా ఆహారం, మందులు, నిత్యావసరాలకే</span></li>
+        <li><b>1457/17</b><span>తెలంగాణ ప్రభుత్వ నమోదిత సంస్థ</span></li>
+        <li><b>సందర్శన</b><span>స్వయంగా వచ్చి భోజనం వడ్డించండి — ఏర్పాట్లు మేం చేస్తాం</span></li>
+      </ul>
+      <a href="#donate" class="btn btn-give glance-btn">ఇప్పుడే ఇవ్వండి →</a>
+    </aside>
   </div>
 </section>
 
 <!-- DONATE -->
 <section class="donate" id="donate">
   <div class="wrap">
-    <div style="max-width:640px;margin:0 auto 44px;text-align:center">
+    <div style="max-width:640px;margin:0 auto 34px;text-align:center">
       <span class="eyebrow">విరాళం</span>
       <h2>నేరుగా ఆశ్రమానికే ఇవ్వండి.</h2>
       <p class="lead" style="margin-top:14px">మీ విరాళం నేరుగా స్పందన సొంత బ్యాంక్ ఖాతాలోకే వెళ్తుంది.</p>
@@ -635,6 +699,10 @@ h1,h2,h3{line-height:1.35}
         <div class="row"><div><div class="k">ఖాతా నంబర్</div><div class="v">14561369306</div></div><button class="copy" data-copy="14561369306">కాపీ</button></div>
         <div class="row"><div><div class="k">IFSC</div><div class="v">KVBL0001456</div></div><button class="copy" data-copy="KVBL0001456">కాపీ</button></div>
         <div class="row"><div><div class="k">బ్యాంక్ &amp; బ్రాంచ్</div><div class="v">Karur Vysya Bank, Dilsukhnagar</div></div></div>
+        <div class="abroad">
+          <b>విదేశాల నుండి ఇవ్వాలనుకుంటున్నారా?</b>
+          <span>+1 (312) 504-4076 నంబర్‌లో ఉదయ్‌కి వాట్సాప్ చేయండి — విరాళం పంపడంలో సహాయం చేస్తారు. మీకు కృతజ్ఞతలు చెప్పగలిగేలా ట్రాన్స్‌ఫర్ రిమార్క్స్‌లో మీ పేరు రాయండి.</span>
+        </div>
       </div>
       <div class="card upi">
         <h3>UPI ద్వారా చెల్లించండి</h3>
@@ -646,11 +714,11 @@ h1,h2,h3{line-height:1.35}
           <li>చెల్లింపు పేరు Spandana Paladi Papa అని ఉందో లేదో చూసుకోండి.</li>
           <li>మీ విరాళం పంపండి.</li>
         </ol>
-      </div>
-    </div>
-    <div class="after">
+    <div class="after after-in">
       <p>🙏 విరాళం ఇచ్చాక మీ పేరు మాకు పంపండి — పెద్దలు మీ పేరుతో ఆశీర్వదిస్తారు.</p>
       <div style="display:flex;gap:16px;flex-wrap:wrap"><a href="https://wa.me/13125044076?text=%E0%B0%A8%E0%B0%AE%E0%B0%B8%E0%B1%8D%E0%B0%95%E0%B0%BE%E0%B0%B0%E0%B0%82%21%20%E0%B0%B8%E0%B1%8D%E0%B0%AA%E0%B0%82%E0%B0%A6%E0%B0%A8%E0%B0%95%E0%B1%81%20%E0%B0%B5%E0%B0%BF%E0%B0%B0%E0%B0%BE%E0%B0%B3%E0%B0%82%20%E0%B0%87%E0%B0%9A%E0%B1%8D%E0%B0%9A%E0%B0%BE%E0%B0%A8%E0%B1%81.%20%E0%B0%A8%E0%B0%BE%20%E0%B0%AA%E0%B1%87%E0%B0%B0%E0%B1%81%20" target="_blank" rel="noopener">ఉదయ్‌కి వాట్సాప్ (US)</a><a href="https://wa.me/919866526999?text=%E0%B0%A8%E0%B0%AE%E0%B0%B8%E0%B1%8D%E0%B0%95%E0%B0%BE%E0%B0%B0%E0%B0%82%21%20%E0%B0%B8%E0%B1%8D%E0%B0%AA%E0%B0%82%E0%B0%A6%E0%B0%A8%E0%B0%95%E0%B1%81%20%E0%B0%B5%E0%B0%BF%E0%B0%B0%E0%B0%BE%E0%B0%B3%E0%B0%82%20%E0%B0%87%E0%B0%9A%E0%B1%8D%E0%B0%9A%E0%B0%BE%E0%B0%A8%E0%B1%81.%20%E0%B0%A8%E0%B0%BE%20%E0%B0%AA%E0%B1%87%E0%B0%B0%E0%B1%81%20" target="_blank" rel="noopener">ప్రభాకర్‌కి వాట్సాప్ (భారత్)</a></div>
+    </div>
+      </div>
     </div>
   </div>
 </section>
@@ -667,6 +735,11 @@ h1,h2,h3{line-height:1.35}
         <li><span class="n">2</span><div><b>అన్నీ మేమే ఏర్పాటు చేస్తాం</b>భోజనం ఏర్పాటు చేసి, మీరు వస్తున్నారని పెద్దలకు తెలియజేస్తాం.</div></li>
         <li><span class="n">3</span><div><b>వడ్డించండి, పంచుకోండి, ఆశీర్వాదాలు పొందండి</b>భోజనం వడ్డించి, పెద్దలతో సమయం గడిపి, వారి ఆశీర్వాదాలు పొందండి.</div></li>
       </ul>
+      <div class="where-card">
+        <div class="pin2"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"></path><circle cx="12" cy="9.5" r="2.5"></circle></svg></div>
+        <div><b>మా చిరునామా</b><span>ప్లాట్ నం. 55, రోడ్ నం. 5, వివేకానంద నగర్, మన్సూరాబాద్, సరూర్‌నగర్, హైదరాబాద్ – 500068</span>
+        <a href="https://www.google.com/maps/search/?api=1&amp;query=Spandana+Old+Age+Home+Vivekananda+Nagar+Mansoorabad+Hyderabad+500068" target="_blank" rel="noopener">దారి చూపించు →</a></div>
+      </div>
     </div>
     <div class="card">
       <h3>సందర్శన లేదా భోజనం అంకితం</h3>
