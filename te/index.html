@@ -463,6 +463,23 @@ section{padding:56px 0}
 @media (max-width:520px){.dn-you{grid-column:auto}}
 @media (max-width:920px){.donors-head{grid-template-columns:1fr;gap:10px}.dn-grid{grid-template-columns:1fr 1fr}}
 @media (max-width:520px){.dn-grid{grid-template-columns:1fr}}
+
+/* ---- photo gallery ---- */
+.photos{padding:52px 0!important;background:var(--ivory)}
+.ph-grid{columns:6 190px;column-gap:12px}
+.ph{break-inside:avoid;margin:0 0 12px;background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.ph button{display:block;width:100%;padding:0;border:0;background:none;cursor:zoom-in}
+.ph img{width:100%;height:auto;display:block;transition:transform .35s}
+.ph button:hover img{transform:scale(1.04)}
+.ph figcaption{font-size:.82rem;color:var(--muted);padding:8px 10px 10px;line-height:1.4}
+.lb{position:fixed;inset:0;z-index:200;background:rgba(20,14,10,.92);display:flex;align-items:center;justify-content:center;padding:24px}
+.lb[hidden]{display:none}
+.lb figure{max-width:min(92vw,620px);text-align:center}
+.lb img{max-width:100%;max-height:78vh;width:auto;border-radius:8px;image-rendering:auto}
+.lb figcaption{color:#fff;margin-top:12px;font-size:1rem}
+.lb-x{position:absolute;top:14px;right:18px;background:none;border:0;color:#fff;font-size:2.4rem;cursor:pointer;line-height:1}
+.lb-nav{background:rgba(255,255,255,.12);border:0;color:#fff;font-size:2rem;width:48px;height:48px;border-radius:50%;cursor:pointer;flex-shrink:0;margin:0 10px}
+@media (max-width:920px){.ph-grid{columns:2 150px;column-gap:10px}.lb-nav{position:absolute;bottom:20px}.lb-prev{left:30%}.lb-next{right:30%}}
 /* sticky give bar (mobile) */
 .givebar{display:none}
 
@@ -525,6 +542,7 @@ h1,h2,h3{line-height:1.35}
       <li><a href="#story">వారి కథ</a></li>
       <li><a href="#give">మీ విరాళం</a></li>
       <li><a href="#where">ఎక్కడికి వెళ్తుంది</a></li>
+      <li><a href="#photos">ఫోటోలు</a></li>
       <li><a href="#donors">దాతలు</a></li>
       <li><a href="#committee">కమిటీ</a></li>
       <li><a href="#visit">సందర్శన</a></li>
@@ -668,6 +686,33 @@ h1,h2,h3{line-height:1.35}
   </div>
 </section>
 
+
+<!-- PHOTOS -->
+<section class="photos" id="photos">
+  <div class="wrap">
+    <div class="donors-head">
+      <div>
+        <span class="eyebrow">స్పందనలో జీవితం</span>
+        <h2>మీ విరాళం అండగా నిలిచే ఆశ్రమాన్ని చూడండి.</h2>
+      </div>
+      <p>రోజువారీ భోజనం, పెద్దలు గడిపే హాళ్ళు, సందర్శించి సహాయం చేసే వారు. ఏ ఫోటోనైనా పెద్దదిగా చూడటానికి నొక్కండి.</p>
+    </div>
+    <div class="ph-grid">
+      <figure class="ph"><button type="button" data-src="../photos/building.jpg" aria-label="పెద్దదిగా చూడండి: వివేకానంద నగర్, మన్సూరాబాద్‌లోని ఆశ్రమం"><img src="../photos/building.jpg" alt="వివేకానంద నగర్, మన్సూరాబాద్‌లోని ఆశ్రమం" loading="lazy"></button><figcaption>వివేకానంద నగర్, మన్సూరాబాద్‌లోని ఆశ్రమం</figcaption></figure>
+      <figure class="ph"><button type="button" data-src="../photos/serving-meals.jpg" aria-label="పెద్దదిగా చూడండి: పెద్దలకు భోజనం వడ్డిస్తున్న దృశ్యం"><img src="../photos/serving-meals.jpg" alt="పెద్దలకు భోజనం వడ్డిస్తున్న దృశ్యం" loading="lazy"></button><figcaption>పెద్దలకు భోజనం వడ్డిస్తున్న దృశ్యం</figcaption></figure>
+      <figure class="ph"><button type="button" data-src="../photos/mealtime.jpg" aria-label="పెద్దదిగా చూడండి: భోజన సమయంలో పెద్దలు"><img src="../photos/mealtime.jpg" alt="భోజన సమయంలో పెద్దలు" loading="lazy"></button><figcaption>భోజన సమయంలో పెద్దలు</figcaption></figure>
+      <figure class="ph"><button type="button" data-src="../photos/dining-hall.jpg" aria-label="పెద్దదిగా చూడండి: భోజనశాల"><img src="../photos/dining-hall.jpg" alt="భోజనశాల" loading="lazy"></button><figcaption>భోజనశాల</figcaption></figure>
+      <figure class="ph"><button type="button" data-src="../photos/common-hall.jpg" aria-label="పెద్దదిగా చూడండి: సామూహిక హాలు"><img src="../photos/common-hall.jpg" alt="సామూహిక హాలు" loading="lazy"></button><figcaption>సామూహిక హాలు</figcaption></figure>
+      <figure class="ph"><button type="button" data-src="../photos/gathering-hall.jpg" aria-label="పెద్దదిగా చూడండి: శ్రీమతి పాలడి కల్పన పరమేశ్వర్ వేదికలో సమావేశం"><img src="../photos/gathering-hall.jpg" alt="శ్రీమతి పాలడి కల్పన పరమేశ్వర్ వేదికలో సమావేశం" loading="lazy"></button><figcaption>శ్రీమతి పాలడి కల్పన పరమేశ్వర్ వేదికలో సమావేశం</figcaption></figure>
+      <figure class="ph"><button type="button" data-src="../photos/remembrance.jpg" aria-label="పెద్దదిగా చూడండి: ఆశ్రమంలో సంస్మరణ కార్యక్రమం"><img src="../photos/remembrance.jpg" alt="ఆశ్రమంలో సంస్మరణ కార్యక్రమం" loading="lazy"></button><figcaption>ఆశ్రమంలో సంస్మరణ కార్యక్రమం</figcaption></figure>
+      <figure class="ph"><button type="button" data-src="../photos/lift-donors.jpg" aria-label="పెద్దదిగా చూడండి: నార్త్ అమెరికన్ పద్మశాలి అసోసియేషన్ విరాళంగా ఇచ్చిన లిఫ్ట్"><img src="../photos/lift-donors.jpg" alt="నార్త్ అమెరికన్ పద్మశాలి అసోసియేషన్ విరాళంగా ఇచ్చిన లిఫ్ట్" loading="lazy"></button><figcaption>నార్త్ అమెరికన్ పద్మశాలి అసోసియేషన్ విరాళంగా ఇచ్చిన లిఫ్ట్</figcaption></figure>
+      <figure class="ph"><button type="button" data-src="../photos/felicitation.jpg" aria-label="పెద్దదిగా చూడండి: ఆశ్రమంలో సన్మాన కార్యక్రమం"><img src="../photos/felicitation.jpg" alt="ఆశ్రమంలో సన్మాన కార్యక్రమం" loading="lazy"></button><figcaption>ఆశ్రమంలో సన్మాన కార్యక్రమం</figcaption></figure>
+      <figure class="ph"><button type="button" data-src="../photos/visitor-honoured.jpg" aria-label="పెద్దదిగా చూడండి: అతిథికి సన్మానం"><img src="../photos/visitor-honoured.jpg" alt="అతిథికి సన్మానం" loading="lazy"></button><figcaption>అతిథికి సన్మానం</figcaption></figure>
+      <figure class="ph"><button type="button" data-src="../photos/donor-plaque.jpg" aria-label="పెద్దదిగా చూడండి: ఆశ్రమంలో దాతల శిలాఫలకం"><img src="../photos/donor-plaque.jpg" alt="ఆశ్రమంలో దాతల శిలాఫలకం" loading="lazy"></button><figcaption>ఆశ్రమంలో దాతల శిలాఫలకం</figcaption></figure>
+    </div>
+  </div>
+  <div class="lb" id="lb" hidden=""><button type="button" class="lb-x" aria-label="మూసివేయి">×</button><button type="button" class="lb-nav lb-prev" aria-label="మునుపటి">‹</button><figure><img id="lbImg" alt=""><figcaption id="lbCap"></figcaption></figure><button type="button" class="lb-nav lb-next" aria-label="తరువాత">›</button></div>
+</section>
 
 <!-- DONORS -->
 <section class="donors" id="donors">
@@ -957,6 +1002,18 @@ h1,h2,h3{line-height:1.35}
     out.style.display='block';
     out.innerHTML=`✓ మీ సందేశం సిద్ధంగా ఉంది. వాట్సాప్‌లో <a href="https://wa.me/13125044076?text=${enc}" target="_blank" rel="noopener">ఉదయ్‌కి (US)</a> లేదా <a href="https://wa.me/919866526999?text=${enc}" target="_blank" rel="noopener">ప్రభాకర్‌కి (భారత్)</a> పంపండి.`;
   });
+
+  // photo lightbox
+  (function(){const lb=document.getElementById('lb'); if(!lb)return; const img=document.getElementById('lbImg'), cap=document.getElementById('lbCap');
+    const btns=[...document.querySelectorAll('.ph button')]; let i=0;
+    const show=k=>{i=(k+btns.length)%btns.length; const b=btns[i]; img.src=b.dataset.src; img.alt=b.querySelector('img').alt; cap.textContent=b.parentNode.querySelector('figcaption').textContent; lb.hidden=false;};
+    btns.forEach((b,k)=>b.addEventListener('click',()=>show(k)));
+    lb.querySelector('.lb-x').addEventListener('click',()=>lb.hidden=true);
+    lb.querySelector('.lb-prev').addEventListener('click',e=>{e.stopPropagation();show(i-1)});
+    lb.querySelector('.lb-next').addEventListener('click',e=>{e.stopPropagation();show(i+1)});
+    lb.addEventListener('click',e=>{if(e.target===lb)lb.hidden=true});
+    document.addEventListener('keydown',e=>{if(lb.hidden)return; if(e.key==='Escape')lb.hidden=true; if(e.key==='ArrowLeft')show(i-1); if(e.key==='ArrowRight')show(i+1);});
+  })();
 })();
 </script>
 

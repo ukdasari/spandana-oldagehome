@@ -464,6 +464,23 @@ section{padding:56px 0}
 @media (max-width:520px){.dn-you{grid-column:auto}}
 @media (max-width:920px){.donors-head{grid-template-columns:1fr;gap:10px}.dn-grid{grid-template-columns:1fr 1fr}}
 @media (max-width:520px){.dn-grid{grid-template-columns:1fr}}
+
+/* ---- photo gallery ---- */
+.photos{padding:52px 0!important;background:var(--ivory)}
+.ph-grid{columns:6 190px;column-gap:12px}
+.ph{break-inside:avoid;margin:0 0 12px;background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.ph button{display:block;width:100%;padding:0;border:0;background:none;cursor:zoom-in}
+.ph img{width:100%;height:auto;display:block;transition:transform .35s}
+.ph button:hover img{transform:scale(1.04)}
+.ph figcaption{font-size:.82rem;color:var(--muted);padding:8px 10px 10px;line-height:1.4}
+.lb{position:fixed;inset:0;z-index:200;background:rgba(20,14,10,.92);display:flex;align-items:center;justify-content:center;padding:24px}
+.lb[hidden]{display:none}
+.lb figure{max-width:min(92vw,620px);text-align:center}
+.lb img{max-width:100%;max-height:78vh;width:auto;border-radius:8px;image-rendering:auto}
+.lb figcaption{color:#fff;margin-top:12px;font-size:1rem}
+.lb-x{position:absolute;top:14px;right:18px;background:none;border:0;color:#fff;font-size:2.4rem;cursor:pointer;line-height:1}
+.lb-nav{background:rgba(255,255,255,.12);border:0;color:#fff;font-size:2rem;width:48px;height:48px;border-radius:50%;cursor:pointer;flex-shrink:0;margin:0 10px}
+@media (max-width:920px){.ph-grid{columns:2 150px;column-gap:10px}.lb-nav{position:absolute;bottom:20px}.lb-prev{left:30%}.lb-next{right:30%}}
 /* sticky give bar (mobile) */
 .givebar{display:none}
 
@@ -506,6 +523,7 @@ section{padding:56px 0}
       <li><a href="#story">Their story</a></li>
       <li><a href="#give">Your gift</a></li>
       <li><a href="#where">Where it goes</a></li>
+      <li><a href="#photos">Photos</a></li>
       <li><a href="#donors">Donors</a></li>
       <li><a href="#committee">Committee</a></li>
       <li><a href="#visit">Visit</a></li>
@@ -649,6 +667,33 @@ section{padding:56px 0}
   </div>
 </section>
 
+
+<!-- PHOTOS -->
+<section class="photos" id="photos">
+  <div class="wrap">
+    <div class="donors-head">
+      <div>
+        <span class="eyebrow">Life at Spandana</span>
+        <h2>See the home your gift supports.</h2>
+      </div>
+      <p>Daily meals, the halls where residents spend their days, and the people who visit and give. Tap any photo to see it larger.</p>
+    </div>
+    <div class="ph-grid">
+      <figure class="ph"><button type="button" data-src="photos/building.jpg" aria-label="Enlarge: The home in Vivekananda Nagar, Mansoorabad"><img src="photos/building.jpg" alt="The home in Vivekananda Nagar, Mansoorabad" loading="lazy"></button><figcaption>The home in Vivekananda Nagar, Mansoorabad</figcaption></figure>
+      <figure class="ph"><button type="button" data-src="photos/serving-meals.jpg" aria-label="Enlarge: Meals being served to residents"><img src="photos/serving-meals.jpg" alt="Meals being served to residents" loading="lazy"></button><figcaption>Meals being served to residents</figcaption></figure>
+      <figure class="ph"><button type="button" data-src="photos/mealtime.jpg" aria-label="Enlarge: Residents at mealtime"><img src="photos/mealtime.jpg" alt="Residents at mealtime" loading="lazy"></button><figcaption>Residents at mealtime</figcaption></figure>
+      <figure class="ph"><button type="button" data-src="photos/dining-hall.jpg" aria-label="Enlarge: The dining hall"><img src="photos/dining-hall.jpg" alt="The dining hall" loading="lazy"></button><figcaption>The dining hall</figcaption></figure>
+      <figure class="ph"><button type="button" data-src="photos/common-hall.jpg" aria-label="Enlarge: The common hall"><img src="photos/common-hall.jpg" alt="The common hall" loading="lazy"></button><figcaption>The common hall</figcaption></figure>
+      <figure class="ph"><button type="button" data-src="photos/gathering-hall.jpg" aria-label="Enlarge: A gathering at the Smt. Paladi Kalpana Parameshwar hall"><img src="photos/gathering-hall.jpg" alt="A gathering at the Smt. Paladi Kalpana Parameshwar hall" loading="lazy"></button><figcaption>A gathering at the Smt. Paladi Kalpana Parameshwar hall</figcaption></figure>
+      <figure class="ph"><button type="button" data-src="photos/remembrance.jpg" aria-label="Enlarge: A remembrance ceremony at the home"><img src="photos/remembrance.jpg" alt="A remembrance ceremony at the home" loading="lazy"></button><figcaption>A remembrance ceremony at the home</figcaption></figure>
+      <figure class="ph"><button type="button" data-src="photos/lift-donors.jpg" aria-label="Enlarge: Lift donated by the North American Padmashali Association"><img src="photos/lift-donors.jpg" alt="Lift donated by the North American Padmashali Association" loading="lazy"></button><figcaption>Lift donated by the North American Padmashali Association</figcaption></figure>
+      <figure class="ph"><button type="button" data-src="photos/felicitation.jpg" aria-label="Enlarge: A felicitation at the home"><img src="photos/felicitation.jpg" alt="A felicitation at the home" loading="lazy"></button><figcaption>A felicitation at the home</figcaption></figure>
+      <figure class="ph"><button type="button" data-src="photos/visitor-honoured.jpg" aria-label="Enlarge: Honouring a visitor"><img src="photos/visitor-honoured.jpg" alt="Honouring a visitor" loading="lazy"></button><figcaption>Honouring a visitor</figcaption></figure>
+      <figure class="ph"><button type="button" data-src="photos/donor-plaque.jpg" aria-label="Enlarge: A donor plaque at the home"><img src="photos/donor-plaque.jpg" alt="A donor plaque at the home" loading="lazy"></button><figcaption>A donor plaque at the home</figcaption></figure>
+    </div>
+  </div>
+  <div class="lb" id="lb" hidden><button type="button" class="lb-x" aria-label="Close">×</button><button type="button" class="lb-nav lb-prev" aria-label="Previous">‹</button><figure><img id="lbImg" alt=""><figcaption id="lbCap"></figcaption></figure><button type="button" class="lb-nav lb-next" aria-label="Next">›</button></div>
+</section>
 
 <!-- DONORS -->
 <section class="donors" id="donors">
@@ -938,6 +983,18 @@ section{padding:56px 0}
     out.style.display='block';
     out.innerHTML=`✓ Your message is ready. Send it on WhatsApp to <a href="https://wa.me/13125044076?text=${enc}" target="_blank" rel="noopener">Uday (US)</a> or <a href="https://wa.me/919866526999?text=${enc}" target="_blank" rel="noopener">Prabhakar (India)</a>.`;
   });
+
+  // photo lightbox
+  (function(){const lb=document.getElementById('lb'); if(!lb)return; const img=document.getElementById('lbImg'), cap=document.getElementById('lbCap');
+    const btns=[...document.querySelectorAll('.ph button')]; let i=0;
+    const show=k=>{i=(k+btns.length)%btns.length; const b=btns[i]; img.src=b.dataset.src; img.alt=b.querySelector('img').alt; cap.textContent=b.parentNode.querySelector('figcaption').textContent; lb.hidden=false;};
+    btns.forEach((b,k)=>b.addEventListener('click',()=>show(k)));
+    lb.querySelector('.lb-x').addEventListener('click',()=>lb.hidden=true);
+    lb.querySelector('.lb-prev').addEventListener('click',e=>{e.stopPropagation();show(i-1)});
+    lb.querySelector('.lb-next').addEventListener('click',e=>{e.stopPropagation();show(i+1)});
+    lb.addEventListener('click',e=>{if(e.target===lb)lb.hidden=true});
+    document.addEventListener('keydown',e=>{if(lb.hidden)return; if(e.key==='Escape')lb.hidden=true; if(e.key==='ArrowLeft')show(i-1); if(e.key==='ArrowRight')show(i+1);});
+  })();
 })();
 </script>
 </body>
