@@ -468,7 +468,7 @@ section{padding:56px 0}
 /* ---- photo gallery ---- */
 .photos{padding:52px 0!important;background:var(--ivory)}
 .ph-grid{columns:6 190px;column-gap:12px}
-.ph{break-inside:avoid;margin:0 0 12px;background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.ph-grid .ph{break-inside:avoid;margin:0 0 12px;background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
 .ph button{display:block;width:100%;padding:0;border:0;background:none;cursor:zoom-in}
 .ph img{width:100%;height:auto;display:block;transition:transform .35s}
 .ph button:hover img{transform:scale(1.04)}
@@ -519,6 +519,30 @@ section{padding:56px 0}
   .menu-btn{display:block}
   .lang{margin-left:auto}
 }
+
+/* ---- compact committee ---- */
+.committee{padding:44px 0 40px!important}
+.donors{padding-bottom:36px!important}
+.donors-head{margin-bottom:22px}
+.mem{display:grid!important;grid-template-columns:52px 1fr;column-gap:12px;text-align:left!important;align-items:center;padding:16px!important}
+.mem .av{width:52px!important;height:52px!important;margin:0!important;grid-row:1/5;font-size:1.05rem!important}
+.mem .r{font-size:.66rem!important}
+.mem h3{font-size:1.02rem!important;margin:2px 0!important}
+.mem .ph{font-size:.88rem!important}
+.mem .acts{justify-content:flex-start!important;margin-top:6px!important}
+.execs{margin-top:28px!important}
+.execs h3{margin-bottom:14px!important}
+.xm{display:grid;grid-template-columns:40px minmax(0,1fr);column-gap:10px;align-items:center;text-align:left!important;padding:12px!important;min-width:0}
+.xm .av{grid-row:1/3}
+.xm h4{margin:0!important;align-self:end}
+.xm .r{align-self:start;letter-spacing:.06em!important}
+.xm-grid{grid-template-columns:repeat(7,minmax(0,1fr))}
+.com-grid{grid-template-columns:repeat(5,minmax(0,1fr))}
+.xm .av{width:40px!important;height:40px!important;margin:0!important;font-size:.9rem!important;flex-shrink:0}
+.xm h4{font-size:.93rem!important}
+.trustline{margin-top:20px!important}
+@media (max-width:1100px){.xm-grid{grid-template-columns:repeat(4,minmax(0,1fr))!important}.com-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media (max-width:920px){.xm-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important}.com-grid{grid-template-columns:1fr}}
 /* sticky give bar (mobile) */
 .givebar{display:none}
 
@@ -789,10 +813,12 @@ section{padding:56px 0}
 <!-- COMMITTEE -->
 <section class="committee" id="committee">
   <div class="wrap">
-    <div style="text-align:center;max-width:640px;margin:0 auto 34px">
-      <span class="eyebrow">Our committee</span>
-      <h2>The people behind Spandana.</h2>
-      <p class="lead" style="margin-top:14px">The home is run by a dedicated committee. Reach out to any of them with questions.</p>
+    <div class="donors-head">
+      <div>
+        <span class="eyebrow">Our committee</span>
+        <h2>The people behind Spandana.</h2>
+      </div>
+      <p>The home is run by a dedicated committee. Reach out to any of them with questions.</p>
     </div>
     <div class="com-grid">
       <div class="mem"><div class="av">CP</div><div class="r">President</div><h3>Chippa Prabhakar</h3><div class="ph">+91 98665 26999</div><div class="acts"><a href="tel:+919866526999">Call</a><a class="wa" href="https://wa.me/919866526999" target="_blank" rel="noopener">WhatsApp</a></div></div>
@@ -805,20 +831,20 @@ section{padding:56px 0}
     <div class="execs">
       <h3>Executive committee</h3>
       <div class="xm-grid">
-        <div class="xm"><div class="av">KP</div><h4>Kalpana Paladi</h4><div class="r">Executive Member</div></div>
-        <div class="xm"><div class="av">SA</div><h4>Srinivas Ankam</h4><div class="r">Executive Member</div></div>
-        <div class="xm"><div class="av">PP</div><h4>Praveen Kumar Paladhi</h4><div class="r">Executive Member</div></div>
-        <div class="xm"><div class="av">GG</div><h4>Govardhana Gajam</h4><div class="r">Executive Member</div></div>
-        <div class="xm"><div class="av">RB</div><h4>Rajashekar Buram</h4><div class="r">Executive Member</div></div>
-        <div class="xm"><div class="av">MP</div><h4>Murali Paladhi</h4><div class="r">Executive Member</div></div>
-        <div class="xm"><div class="av">VP</div><h4>Veerender Paladhi</h4><div class="r">Executive Member</div></div>
-        <div class="xm"><div class="av">BG</div><h4>Babu Rao Gadige</h4><div class="r">Executive Member</div></div>
-        <div class="xm"><div class="av">SG</div><h4>Satyanarayana Ganji</h4><div class="r">Executive Member</div></div>
-        <div class="xm"><div class="av">SR</div><h4>Suguna Rudra</h4><div class="r">Executive Member</div></div>
-        <div class="xm"><div class="av">SP</div><h4>Surya Prakash Pallati</h4><div class="r">Executive Member</div></div>
-        <div class="xm"><div class="av">BK</div><h4>Balakrishna Kaukuntla</h4><div class="r">Executive Member</div></div>
-        <div class="xm"><div class="av">VS</div><h4>Venkat Kiran Sripuram</h4><div class="r">Executive Member</div></div>
-        <div class="xm"><div class="av">RV</div><h4>Rajkamal Vasam</h4><div class="r">Executive Member</div></div>
+        <div class="xm"><div class="av">KP</div><h4>Kalpana Paladi</h4><div class="r">Member</div></div>
+        <div class="xm"><div class="av">SA</div><h4>Srinivas Ankam</h4><div class="r">Member</div></div>
+        <div class="xm"><div class="av">PP</div><h4>Praveen Kumar Paladhi</h4><div class="r">Member</div></div>
+        <div class="xm"><div class="av">GG</div><h4>Govardhana Gajam</h4><div class="r">Member</div></div>
+        <div class="xm"><div class="av">RB</div><h4>Rajashekar Buram</h4><div class="r">Member</div></div>
+        <div class="xm"><div class="av">MP</div><h4>Murali Paladhi</h4><div class="r">Member</div></div>
+        <div class="xm"><div class="av">VP</div><h4>Veerender Paladhi</h4><div class="r">Member</div></div>
+        <div class="xm"><div class="av">BG</div><h4>Babu Rao Gadige</h4><div class="r">Member</div></div>
+        <div class="xm"><div class="av">SG</div><h4>Satyanarayana Ganji</h4><div class="r">Member</div></div>
+        <div class="xm"><div class="av">SR</div><h4>Suguna Rudra</h4><div class="r">Member</div></div>
+        <div class="xm"><div class="av">SP</div><h4>Surya Prakash Pallati</h4><div class="r">Member</div></div>
+        <div class="xm"><div class="av">BK</div><h4>Balakrishna Kaukuntla</h4><div class="r">Member</div></div>
+        <div class="xm"><div class="av">VS</div><h4>Venkat Kiran Sripuram</h4><div class="r">Member</div></div>
+        <div class="xm"><div class="av">RV</div><h4>Rajkamal Vasam</h4><div class="r">Member</div></div>
       </div>
     </div>
     <div class="trustline"><span>✔ Committee as filed with the Registrar of Societies, Ranga Reddy — acknowledged <b>12 August 2026</b></span></div>

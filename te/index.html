@@ -467,7 +467,7 @@ section{padding:56px 0}
 /* ---- photo gallery ---- */
 .photos{padding:52px 0!important;background:var(--ivory)}
 .ph-grid{columns:6 190px;column-gap:12px}
-.ph{break-inside:avoid;margin:0 0 12px;background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.ph-grid .ph{break-inside:avoid;margin:0 0 12px;background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
 .ph button{display:block;width:100%;padding:0;border:0;background:none;cursor:zoom-in}
 .ph img{width:100%;height:auto;display:block;transition:transform .35s}
 .ph button:hover img{transform:scale(1.04)}
@@ -518,6 +518,30 @@ section{padding:56px 0}
   .menu-btn{display:block}
   .lang{margin-left:auto}
 }
+
+/* ---- compact committee ---- */
+.committee{padding:44px 0 40px!important}
+.donors{padding-bottom:36px!important}
+.donors-head{margin-bottom:22px}
+.mem{display:grid!important;grid-template-columns:52px 1fr;column-gap:12px;text-align:left!important;align-items:center;padding:16px!important}
+.mem .av{width:52px!important;height:52px!important;margin:0!important;grid-row:1/5;font-size:1.05rem!important}
+.mem .r{font-size:.66rem!important}
+.mem h3{font-size:1.02rem!important;margin:2px 0!important}
+.mem .ph{font-size:.88rem!important}
+.mem .acts{justify-content:flex-start!important;margin-top:6px!important}
+.execs{margin-top:28px!important}
+.execs h3{margin-bottom:14px!important}
+.xm{display:grid;grid-template-columns:40px minmax(0,1fr);column-gap:10px;align-items:center;text-align:left!important;padding:12px!important;min-width:0}
+.xm .av{grid-row:1/3}
+.xm h4{margin:0!important;align-self:end}
+.xm .r{align-self:start;letter-spacing:.06em!important}
+.xm-grid{grid-template-columns:repeat(7,minmax(0,1fr))}
+.com-grid{grid-template-columns:repeat(5,minmax(0,1fr))}
+.xm .av{width:40px!important;height:40px!important;margin:0!important;font-size:.9rem!important;flex-shrink:0}
+.xm h4{font-size:.93rem!important}
+.trustline{margin-top:20px!important}
+@media (max-width:1100px){.xm-grid{grid-template-columns:repeat(4,minmax(0,1fr))!important}.com-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media (max-width:920px){.xm-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important}.com-grid{grid-template-columns:1fr}}
 /* sticky give bar (mobile) */
 .givebar{display:none}
 
@@ -808,10 +832,12 @@ h1,h2,h3{line-height:1.35}
 <!-- COMMITTEE -->
 <section class="committee" id="committee">
   <div class="wrap">
-    <div style="text-align:center;max-width:640px;margin:0 auto 34px">
-      <span class="eyebrow">మా కమిటీ</span>
-      <h2>స్పందన వెనుక ఉన్నవారు.</h2>
-      <p class="lead" style="margin-top:14px">ఆశ్రమాన్ని అంకితభావం గల కమిటీ నడుపుతుంది. ఏ సందేహమున్నా వీరిలో ఎవరినైనా సంప్రదించండి.</p>
+    <div class="donors-head">
+      <div>
+        <span class="eyebrow">మా కమిటీ</span>
+        <h2>స్పందన వెనుక ఉన్నవారు.</h2>
+      </div>
+      <p>ఆశ్రమాన్ని అంకితభావం గల కమిటీ నడుపుతుంది. ఏ సందేహమున్నా వీరిలో ఎవరినైనా సంప్రదించండి.</p>
     </div>
     <div class="com-grid">
       <div class="mem"><div class="av">ప్ర</div><div class="r">అధ్యక్షులు</div><h3>చిప్ప ప్రభాకర్</h3><div class="ph">+91 98665 26999</div><div class="acts"><a href="tel:+919866526999">కాల్</a><a class="wa" href="https://wa.me/919866526999" target="_blank" rel="noopener">వాట్సాప్</a></div></div>
@@ -824,20 +850,20 @@ h1,h2,h3{line-height:1.35}
     <div class="execs">
       <h3>కార్యవర్గం</h3>
       <div class="xm-grid">
-        <div class="xm"><div class="av">క</div><h4>కల్పన పాలడి</h4><div class="r">కార్యవర్గ సభ్యులు</div></div>
-        <div class="xm"><div class="av">శ్రీ</div><h4>శ్రీనివాస్ అంకం</h4><div class="r">కార్యవర్గ సభ్యులు</div></div>
-        <div class="xm"><div class="av">ప్ర</div><h4>ప్రవీణ్ కుమార్ పాలడి</h4><div class="r">కార్యవర్గ సభ్యులు</div></div>
-        <div class="xm"><div class="av">గో</div><h4>గోవర్ధన గాజం</h4><div class="r">కార్యవర్గ సభ్యులు</div></div>
-        <div class="xm"><div class="av">రా</div><h4>రాజశేఖర్ బూరం</h4><div class="r">కార్యవర్గ సభ్యులు</div></div>
-        <div class="xm"><div class="av">ము</div><h4>మురళి పాలడి</h4><div class="r">కార్యవర్గ సభ్యులు</div></div>
-        <div class="xm"><div class="av">వీ</div><h4>వీరేందర్ పాలడి</h4><div class="r">కార్యవర్గ సభ్యులు</div></div>
-        <div class="xm"><div class="av">బా</div><h4>బాబురావు గడిగె</h4><div class="r">కార్యవర్గ సభ్యులు</div></div>
-        <div class="xm"><div class="av">స</div><h4>సత్యనారాయణ గంజి</h4><div class="r">కార్యవర్గ సభ్యులు</div></div>
-        <div class="xm"><div class="av">సు</div><h4>సుగుణ రుద్ర</h4><div class="r">కార్యవర్గ సభ్యులు</div></div>
-        <div class="xm"><div class="av">సూ</div><h4>సూర్యప్రకాష్ పల్లటి</h4><div class="r">కార్యవర్గ సభ్యులు</div></div>
-        <div class="xm"><div class="av">బా</div><h4>బాలకృష్ణ కౌకుంట్ల</h4><div class="r">కార్యవర్గ సభ్యులు</div></div>
-        <div class="xm"><div class="av">వెం</div><h4>వెంకట్ కిరణ్ శ్రీపురం</h4><div class="r">కార్యవర్గ సభ్యులు</div></div>
-        <div class="xm"><div class="av">రా</div><h4>రాజ్‌కమల్ వాసం</h4><div class="r">కార్యవర్గ సభ్యులు</div></div>
+        <div class="xm"><div class="av">క</div><h4>కల్పన పాలడి</h4><div class="r">సభ్యులు</div></div>
+        <div class="xm"><div class="av">శ్రీ</div><h4>శ్రీనివాస్ అంకం</h4><div class="r">సభ్యులు</div></div>
+        <div class="xm"><div class="av">ప్ర</div><h4>ప్రవీణ్ కుమార్ పాలడి</h4><div class="r">సభ్యులు</div></div>
+        <div class="xm"><div class="av">గో</div><h4>గోవర్ధన గాజం</h4><div class="r">సభ్యులు</div></div>
+        <div class="xm"><div class="av">రా</div><h4>రాజశేఖర్ బూరం</h4><div class="r">సభ్యులు</div></div>
+        <div class="xm"><div class="av">ము</div><h4>మురళి పాలడి</h4><div class="r">సభ్యులు</div></div>
+        <div class="xm"><div class="av">వీ</div><h4>వీరేందర్ పాలడి</h4><div class="r">సభ్యులు</div></div>
+        <div class="xm"><div class="av">బా</div><h4>బాబురావు గడిగె</h4><div class="r">సభ్యులు</div></div>
+        <div class="xm"><div class="av">స</div><h4>సత్యనారాయణ గంజి</h4><div class="r">సభ్యులు</div></div>
+        <div class="xm"><div class="av">సు</div><h4>సుగుణ రుద్ర</h4><div class="r">సభ్యులు</div></div>
+        <div class="xm"><div class="av">సూ</div><h4>సూర్యప్రకాష్ పల్లటి</h4><div class="r">సభ్యులు</div></div>
+        <div class="xm"><div class="av">బా</div><h4>బాలకృష్ణ కౌకుంట్ల</h4><div class="r">సభ్యులు</div></div>
+        <div class="xm"><div class="av">వెం</div><h4>వెంకట్ కిరణ్ శ్రీపురం</h4><div class="r">సభ్యులు</div></div>
+        <div class="xm"><div class="av">రా</div><h4>రాజ్‌కమల్ వాసం</h4><div class="r">సభ్యులు</div></div>
       </div>
     </div>
     <div class="trustline"><span>✔ రంగారెడ్డి సొసైటీల రిజిస్ట్రార్ వద్ద దాఖలైన కమిటీ — ఆమోదం: <b>12 ఆగస్టు 2026</b></span></div>
