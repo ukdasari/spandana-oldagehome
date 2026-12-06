@@ -443,6 +443,27 @@ section{padding:56px 0}
 .return-photo{display:block!important}
 .return-photo img{height:auto!important;min-height:0!important;aspect-ratio:4/5!important;max-height:380px;width:100%;object-fit:cover}
 @media (max-width:920px){.return-grid{grid-template-columns:1fr!important}.return-list{grid-template-columns:1fr}.return-list li{flex-direction:row}.return-photo{order:-1}.return-photo img{aspect-ratio:16/9!important;max-height:220px}}
+
+/* ---- donors ---- */
+.donors{background:linear-gradient(180deg,#FFF7EA,var(--ivory));padding:52px 0!important}
+.donors-head{display:grid;grid-template-columns:1.1fr .9fr;gap:36px;align-items:end;margin-bottom:26px}
+.donors-head h2{font-size:clamp(1.7rem,2.6vw,2.3rem)}
+.donors-head p{color:var(--muted);font-size:1.02rem}
+.dn-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.dn{display:flex;gap:14px;align-items:center;background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px 18px;text-decoration:none;color:inherit;transition:transform .2s,box-shadow .2s}
+.dn:hover{transform:translateY(-3px);box-shadow:0 16px 30px -22px rgba(184,80,28,.7)}
+.dav{width:48px;height:48px;border-radius:50%;background:linear-gradient(135deg,var(--gold),var(--terra));color:#fff;display:grid;place-items:center;font-family:'Fraunces',serif;font-weight:600;font-size:1.05rem;flex-shrink:0}
+.dn b{display:block;font-family:'Fraunces',serif;font-weight:600;font-size:1.08rem;color:var(--earth);line-height:1.25}
+.dn span{font-size:.85rem;color:var(--muted)}
+.dn-you{border:1.5px dashed var(--terra);background:#FFFBF6}
+.dn-you .dav{background:#fff;color:var(--terra);border:1.5px dashed var(--terra);font-size:1.5rem}
+.dn-you b{color:var(--terra)}
+.dn-you{grid-column:span 2}
+@media (max-width:1100px){.dn-grid{grid-template-columns:repeat(3,1fr)}.dn-you{grid-column:span 2}}
+@media (max-width:920px){.dn-you{grid-column:span 2}}
+@media (max-width:520px){.dn-you{grid-column:auto}}
+@media (max-width:920px){.donors-head{grid-template-columns:1fr;gap:10px}.dn-grid{grid-template-columns:1fr 1fr}}
+@media (max-width:520px){.dn-grid{grid-template-columns:1fr}}
 /* sticky give bar (mobile) */
 .givebar{display:none}
 
@@ -485,6 +506,7 @@ section{padding:56px 0}
       <li><a href="#story">Their story</a></li>
       <li><a href="#give">Your gift</a></li>
       <li><a href="#where">Where it goes</a></li>
+      <li><a href="#donors">Donors</a></li>
       <li><a href="#committee">Committee</a></li>
       <li><a href="#visit">Visit</a></li>
       <li><a href="#contact">Contact</a></li>
@@ -627,6 +649,28 @@ section{padding:56px 0}
   </div>
 </section>
 
+
+<!-- DONORS -->
+<section class="donors" id="donors">
+  <div class="wrap">
+    <div class="donors-head">
+      <div>
+        <span class="eyebrow">Our donors</span>
+        <h2>Thank you to the people who keep Spandana going.</h2>
+      </div>
+      <p>Every meal served here is made possible by donors like these. With gratitude from all the residents. 🙏</p>
+    </div>
+    <div class="dn-grid">
+        <div class="dn"><div class="dav">HD</div><div><b>Hari Dornala</b><span>Dallas, USA</span></div></div>
+        <div class="dn"><div class="dav">GM</div><div><b>Gopi Maragam</b><span>Dallas, USA</span></div></div>
+        <div class="dn"><div class="dav">SC</div><div><b>Srini Chidurala</b><span>Dallas, USA</span></div></div>
+        <div class="dn"><div class="dav">UD</div><div><b>Uday Kiran Dasari</b><span>Dallas, USA</span></div></div>
+        <div class="dn"><div class="dav">VS</div><div><b>Venkat Sirimalle</b><span>Dallas, USA</span></div></div>
+        <div class="dn"><div class="dav">SV</div><div><b>Srikanth Vala</b><span>Dallas, USA</span></div></div>
+        <a href="#give" class="dn dn-you"><div class="dav">+</div><div><b>Your name here</b><span>Give a meal → join our donors</span></div></a>
+    </div>
+  </div>
+</section>
 
 <!-- COMMITTEE -->
 <section class="committee" id="committee">

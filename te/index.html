@@ -442,6 +442,27 @@ section{padding:56px 0}
 .return-photo{display:block!important}
 .return-photo img{height:auto!important;min-height:0!important;aspect-ratio:4/5!important;max-height:380px;width:100%;object-fit:cover}
 @media (max-width:920px){.return-grid{grid-template-columns:1fr!important}.return-list{grid-template-columns:1fr}.return-list li{flex-direction:row}.return-photo{order:-1}.return-photo img{aspect-ratio:16/9!important;max-height:220px}}
+
+/* ---- donors ---- */
+.donors{background:linear-gradient(180deg,#FFF7EA,var(--ivory));padding:52px 0!important}
+.donors-head{display:grid;grid-template-columns:1.1fr .9fr;gap:36px;align-items:end;margin-bottom:26px}
+.donors-head h2{font-size:clamp(1.7rem,2.6vw,2.3rem)}
+.donors-head p{color:var(--muted);font-size:1.02rem}
+.dn-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.dn{display:flex;gap:14px;align-items:center;background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px 18px;text-decoration:none;color:inherit;transition:transform .2s,box-shadow .2s}
+.dn:hover{transform:translateY(-3px);box-shadow:0 16px 30px -22px rgba(184,80,28,.7)}
+.dav{width:48px;height:48px;border-radius:50%;background:linear-gradient(135deg,var(--gold),var(--terra));color:#fff;display:grid;place-items:center;font-family:'Fraunces',serif;font-weight:600;font-size:1.05rem;flex-shrink:0}
+.dn b{display:block;font-family:'Fraunces',serif;font-weight:600;font-size:1.08rem;color:var(--earth);line-height:1.25}
+.dn span{font-size:.85rem;color:var(--muted)}
+.dn-you{border:1.5px dashed var(--terra);background:#FFFBF6}
+.dn-you .dav{background:#fff;color:var(--terra);border:1.5px dashed var(--terra);font-size:1.5rem}
+.dn-you b{color:var(--terra)}
+.dn-you{grid-column:span 2}
+@media (max-width:1100px){.dn-grid{grid-template-columns:repeat(3,1fr)}.dn-you{grid-column:span 2}}
+@media (max-width:920px){.dn-you{grid-column:span 2}}
+@media (max-width:520px){.dn-you{grid-column:auto}}
+@media (max-width:920px){.donors-head{grid-template-columns:1fr;gap:10px}.dn-grid{grid-template-columns:1fr 1fr}}
+@media (max-width:520px){.dn-grid{grid-template-columns:1fr}}
 /* sticky give bar (mobile) */
 .givebar{display:none}
 
@@ -473,7 +494,7 @@ section{padding:56px 0}
 
 /* ---- Telugu typography ---- */
 body{font-family:'Noto Sans Telugu','Mulish',system-ui,sans-serif;line-height:1.75;font-size:17px}
-h1,h2,h3,.org-name,.letter-card p,.appeal p.big,.promise,.vsteps b,.timeline li b,.where h3,.svc b,.mem h3,.person h3,.addr b,.brand-txt b,.tier .meals,.xm h4,.glance h3,.where-card b{font-family:'Noto Serif Telugu','Fraunces',Georgia,serif}
+h1,h2,h3,.org-name,.letter-card p,.appeal p.big,.promise,.vsteps b,.timeline li b,.where h3,.svc b,.mem h3,.person h3,.addr b,.brand-txt b,.tier .meals,.xm h4,.dn b,.glance h3,.where-card b{font-family:'Noto Serif Telugu','Fraunces',Georgia,serif}
 h1,h2,h3{line-height:1.35}
 .hero h1{font-size:clamp(1.9rem,3.8vw,3rem)!important;line-height:1.35}
 .org-name{line-height:1.35}
@@ -504,6 +525,7 @@ h1,h2,h3{line-height:1.35}
       <li><a href="#story">వారి కథ</a></li>
       <li><a href="#give">మీ విరాళం</a></li>
       <li><a href="#where">ఎక్కడికి వెళ్తుంది</a></li>
+      <li><a href="#donors">దాతలు</a></li>
       <li><a href="#committee">కమిటీ</a></li>
       <li><a href="#visit">సందర్శన</a></li>
       <li><a href="#contact">సంప్రదించండి</a></li>
@@ -646,6 +668,28 @@ h1,h2,h3{line-height:1.35}
   </div>
 </section>
 
+
+<!-- DONORS -->
+<section class="donors" id="donors">
+  <div class="wrap">
+    <div class="donors-head">
+      <div>
+        <span class="eyebrow">మా దాతలు</span>
+        <h2>స్పందనను నడిపిస్తున్న దాతలకు కృతజ్ఞతలు.</h2>
+      </div>
+      <p>ఇక్కడ వడ్డించే ప్రతి భోజనం ఇలాంటి దాతల వల్లే సాధ్యమవుతోంది. పెద్దలందరి తరఫున హృదయపూర్వక కృతజ్ఞతలు. 🙏</p>
+    </div>
+    <div class="dn-grid">
+        <div class="dn"><div class="dav">హ</div><div><b>హరి దొర్నాల</b><span>డాలస్, USA</span></div></div>
+        <div class="dn"><div class="dav">గో</div><div><b>గోపి మారగం</b><span>డాలస్, USA</span></div></div>
+        <div class="dn"><div class="dav">శ్రీ</div><div><b>శ్రీని చిదురాల</b><span>డాలస్, USA</span></div></div>
+        <div class="dn"><div class="dav">ఉ</div><div><b>ఉదయ్ కిరణ్ దాసరి</b><span>డాలస్, USA</span></div></div>
+        <div class="dn"><div class="dav">వెం</div><div><b>వెంకట్ సిరిమల్లె</b><span>డాలస్, USA</span></div></div>
+        <div class="dn"><div class="dav">శ్రీ</div><div><b>శ్రీకాంత్ వాల</b><span>డాలస్, USA</span></div></div>
+        <a href="#give" class="dn dn-you"><div class="dav">+</div><div><b>మీ పేరు ఇక్కడ</b><span>భోజనం పెట్టండి → దాతల్లో చేరండి</span></div></a>
+    </div>
+  </div>
+</section>
 
 <!-- COMMITTEE -->
 <section class="committee" id="committee">
