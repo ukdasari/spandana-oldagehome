@@ -481,6 +481,31 @@ section{padding:56px 0}
 .lb-x{position:absolute;top:14px;right:18px;background:none;border:0;color:#fff;font-size:2.4rem;cursor:pointer;line-height:1}
 .lb-nav{background:rgba(255,255,255,.12);border:0;color:#fff;font-size:2rem;width:48px;height:48px;border-radius:50%;cursor:pointer;flex-shrink:0;margin:0 10px}
 @media (max-width:920px){.ph-grid{columns:2 150px;column-gap:10px}.lb-nav{position:absolute;bottom:20px}.lb-prev{left:30%}.lb-next{right:30%}}
+
+/* ---- memorial (masikam) ---- */
+.memorial{background:linear-gradient(160deg,#2A1D16,#3A2418);color:#fff;padding:56px 0!important;position:relative;overflow:hidden}
+.memorial::before{content:"";position:absolute;right:-120px;top:-120px;width:420px;height:420px;border-radius:50%;background:radial-gradient(circle,rgba(245,184,0,.18),transparent 65%)}
+.mem-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center;position:relative}
+.memorial h2{color:#fff;font-size:clamp(1.7rem,2.8vw,2.4rem);margin:4px 0 14px}
+.memorial .eyebrow{color:var(--gold)}
+.mem-copy p{color:rgba(255,255,255,.84);font-size:1.03rem;line-height:1.7}
+.mem-why{margin-top:12px;font-family:'Fraunces',serif;font-style:italic;font-size:1.15rem!important;color:#FFE7B0!important}
+.diya{margin-bottom:10px}
+.mem-ctas{display:flex;gap:12px;flex-wrap:wrap;margin-top:22px}
+.mem-ghost{background:rgba(255,255,255,.1);color:#fff;border:1.5px solid rgba(255,255,255,.4)}
+.mem-ghost:hover{background:rgba(255,255,255,.2)}
+.mem-card{background:#FFFBF4;color:var(--earth);border-radius:18px;padding:28px 28px 24px;box-shadow:0 30px 60px -30px rgba(0,0,0,.6)}
+.mem-card h3{font-size:1.35rem;margin-bottom:12px}
+.mem-steps{list-style:none;display:grid;gap:12px}
+.mem-steps li{display:flex;gap:12px;align-items:flex-start;font-size:.95rem;color:var(--muted);line-height:1.5}
+.mem-steps b{display:block;color:var(--earth);font-size:1rem}
+.mem-steps span{width:30px;height:30px;border-radius:50%;background:var(--gold);color:var(--earth);display:grid;place-items:center;font-weight:900;flex-shrink:0;font-size:.9rem}
+.mem-cost{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:18px}
+.mem-cost div{background:#F4EADB;border-radius:12px;padding:12px 14px}
+.mem-cost b{display:block;font-family:'Fraunces',serif;font-weight:600;font-size:1.4rem;color:var(--terra)}
+.mem-cost span{font-size:.85rem;color:var(--muted)}
+.mem-note{font-size:.85rem;color:var(--muted);margin-top:12px}
+@media (max-width:920px){.mem-grid{grid-template-columns:1fr;gap:26px}.mem-ctas .btn{width:100%}}
 /* sticky give bar (mobile) */
 .givebar{display:none}
 
@@ -523,6 +548,7 @@ section{padding:56px 0}
       <li><a href="#story">Their story</a></li>
       <li><a href="#give">Your gift</a></li>
       <li><a href="#where">Where it goes</a></li>
+      <li><a href="#memorial">In memory</a></li>
       <li><a href="#photos">Photos</a></li>
       <li><a href="#donors">Donors</a></li>
       <li><a href="#committee">Committee</a></li>
@@ -667,6 +693,36 @@ section{padding:56px 0}
   </div>
 </section>
 
+
+<!-- MEMORIAL -->
+<section class="memorial" id="memorial">
+  <div class="wrap mem-grid">
+    <div class="mem-copy">
+      <div class="diya" aria-hidden="true"><svg width="44" height="44" viewBox="0 0 48 48"><path d="M24 6c3 5 6 8 6 12a6 6 0 0 1-12 0c0-4 3-7 6-12z" fill="#F5B800"/><path d="M24 12c1.5 3 3 4.5 3 7a3 3 0 0 1-6 0c0-2.5 1.5-4 3-7z" fill="#FFF3C4"/><path d="M6 28h36c0 7-8 12-18 12S6 35 6 28z" fill="#E2A93B"/><path d="M6 28h36" stroke="#B8501C" stroke-width="2"/></svg></div>
+      <span class="eyebrow">In loving memory · Masikam</span>
+      <h2>Remember a loved one with a meal every month, for 11 months.</h2>
+      <p>When someone dear to us passes away, our tradition marks each month that follows with a remembrance. Many families honor that time by sponsoring dinner for everyone at Spandana once a month, for 11 months. On each monthly date the residents share the meal in your loved one's name and offer prayers for their peace.</p>
+      <p class="mem-why">It turns grief into a blessing that continues month after month. Their memory feeds the elders who need it most.</p>
+      <div class="mem-ctas">
+        <a class="btn btn-give" href="https://wa.me/919866526999?text=Namaste%21%20I%27d%20like%20to%20sponsor%20monthly%20memorial%20meals%20at%20Spandana%20for%2011%20months%20in%20memory%20of%3A%20" target="_blank" rel="noopener">Arrange memorial meals</a>
+        <a class="btn mem-ghost" href="https://wa.me/13125044076?text=Namaste%21%20I%27d%20like%20to%20sponsor%20monthly%20memorial%20meals%20at%20Spandana%20for%2011%20months%20in%20memory%20of%3A%20" target="_blank" rel="noopener">From the USA? WhatsApp Uday</a>
+      </div>
+    </div>
+    <div class="mem-card">
+      <h3>How it works</h3>
+      <ol class="mem-steps">
+        <li><span>1</span><div><b>Tell us about your loved one</b>Their name, and the date they passed away.</div></li>
+        <li><span>2</span><div><b>A dinner every month</b>On the monthly remembrance date, dinner is served to all residents in their name.</div></li>
+        <li><span>3</span><div><b>Prayers for their peace</b>The residents gather and pray for your loved one at each meal.</div></li>
+      </ol>
+      <div class="mem-cost">
+        <div><b>₹10,000</b><span>per month · dinner for 50 elders</span></div>
+        <div><b>₹1,10,000</b><span>for all 11 months</span></div>
+      </div>
+      <p class="mem-note">You can also give month by month. All gifts are tax-deductible in India under Section 354 (80G).</p>
+    </div>
+  </div>
+</section>
 
 <!-- PHOTOS -->
 <section class="photos" id="photos">
@@ -896,7 +952,7 @@ section{padding:56px 0}
         <div class="f2">
           <div><label for="fn">Your name</label><input id="fn" required placeholder="Full name"></div>
           <div><label for="ft">I'd like to</label>
-            <select id="ft"><option>Sponsor a meal</option><option>Visit in person</option><option>Sponsor &amp; visit</option></select></div>
+            <select id="ft"><option>Sponsor a meal</option><option>Visit in person</option><option>Sponsor &amp; visit</option><option>Monthly memorial meals (11 months)</option></select></div>
         </div>
         <div class="f2">
           <div><label for="fo">Occasion</label>
